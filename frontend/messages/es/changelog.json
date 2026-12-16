@@ -1,0 +1,21 @@
+{
+  "metaTitle": "Novedades de RabClip",
+  "metaDescription": "Funciones nuevas, mejoras y correcciones de RabClip, del recorte de Twitch y Kick a los precios y el editor.",
+  "ogTitle": "Novedades de RabClip",
+  "ogDescription": "Qué cambió en RabClip para quien usa el producto. Lo más reciente primero.",
+  "eyebrow": "Actualizaciones",
+  "title": "Novedades",
+  "intro": "Qué cambió para las personas que usan RabClip. Las actualizaciones más recientes van primero.",
+  "hostedApp": "App alojada",
+  "startClipping": "Empieza a recortar",
+  "relatedChange": "Cambio relacionado {label}",
+  "viewOnGitHub": "Ver el changelog en GitHub",
+  "discordUpdates": "Recibe novedades en Discord",
+  "discordDescription": "Activa las notificaciones cuando publiquemos notas de versión.",
+  "categories": {
+    "new": "Nuevo",
+    "improved": "Mejorado",
+    "fixed": "Corregido",
+    "underTheHood": "Por dentro"
+  }
+}

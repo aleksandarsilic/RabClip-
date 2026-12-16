@@ -1,0 +1,691 @@
+{
+  "metadata": {
+    "title": "RabClip – Ubah Video Panjang Jadi Shorts & TikTok Bersubtitle",
+    "description": "Tempel tautan YouTube, Twitch, atau Kick, atau unggah video Anda. RabClip memotong klip vertikal 9:16 yang mengikuti pembicara, subtitle kata per kata, dan tanpa watermark. Klip pertama gratis.",
+    "openGraphDescription": "Ubah video panjang YouTube, VOD Twitch/Kick, dan file unggahan jadi klip 9:16 bersubtitle tanpa watermark. Klip pertama gratis, atau host sendiri dengan Docker.",
+    "twitterDescription": "Ubah video panjang jadi Shorts dan TikTok 9:16 bersubtitle tanpa watermark. Klip pertama gratis, atau host sendiri dengan Docker.",
+    "keywords": {
+      "clipper": "alat clip video AI",
+      "openSource": "video clipper open source",
+      "shorts": "clipper YouTube Shorts",
+      "longToShorts": "video panjang jadi shorts",
+      "maker": "pembuat clip AI"
+    },
+    "structured": {
+      "software": "AI video clipper open source untuk menemukan highlight, membuat crop vertikal, menambahkan caption yang sinkron per kata, dan mengekspor video pendek.",
+      "featureDiscovery": "Penemuan clip berbantuan AI dan skor viral",
+      "featureCrop": "Crop vertikal 9:16 yang mengikuti wajah",
+      "featureCaptions": "Caption animasi yang sinkron per kata",
+      "featureExports": "Ekspor YouTube Shorts, TikTok, dan Instagram Reels",
+      "featureSelfHost": "Hosting mandiri gratis untuk penggunaan nonkomersial dan kreator perorangan",
+      "offerCategory": "Kode sumber untuk hosting mandiri nonkomersial dan kreator perorangan",
+      "ios": "Aplikasi iOS RabClip: ubah video panjang jadi short vertikal ber-caption dari iPhone.",
+      "website": "AI video clipping open source untuk konten pendek."
+    }
+  },
+  "community": {
+    "eyebrow": "Discord RabClip",
+    "title": "Tempat kumpul kreator RabClip",
+    "body": "Bagikan klip untuk masukan jujur, lihat gaya subtitle dan hook kreator lain, atau sampaikan langsung ke tim fitur apa yang harus kami bangun berikutnya.",
+    "join": "Gabung ke Discord",
+    "activities": {
+      "showcase": "Kirim klip dan dapatkan masukan jujur",
+      "tips": "Tukar gaya subtitle dan alur kerja",
+      "ideas": "Usulkan fitur langsung ke tim"
+    }
+  },
+  "footer": {
+    "tagline": "Ubah video panjang dan VOD jadi klip vertikal siap unggah. Pakai versi host atau jalankan sendiri dengan Docker.",
+    "licenseNotice": "Kreator perorangan boleh host sendiri dan memonetisasi secara gratis. Perusahaan, agensi, dan hosting berbayar memerlukan <license>izin tertulis</license>.",
+    "github": "GitHub",
+    "ios": "Aplikasi iOS",
+    "discord": "Komunitas Discord",
+    "columns": {
+      "guides": "Panduan",
+      "compare": "Bandingkan",
+      "product": "Produk"
+    },
+    "columnLinks": "Tautan {heading}",
+    "operator": "RabClip dioperasikan oleh {company}."
+  },
+  "creator": {
+    "codeLead": "Kode",
+    "codeTail": "diterapkan: diskon 20% untuk 3 bulan pertama.",
+    "start": "Mulai buat clip",
+    "dismiss": "Tutup"
+  },
+  "sale": {
+    "pill": "Black Friday: diskon {percent}% untuk Pro dan Creator hingga {date}",
+    "badge": "Diskon {percent}%",
+    "noteYearly": "Diskon {percent}% untuk tahun pertama, lalu ${price}/thn",
+    "headline": "Diskon {percent}% untuk Pro dan Creator",
+    "note": "Black Friday, hingga {date}. Lihat harga",
+    "dismiss": "Tutup",
+    "badgeYearly": "Diskon {percent}% tahunan",
+    "noteMonthly": "Diskon {percent}% untuk {months} bulan pertama, lalu ${price}/bln"
+  },
+  "related": {
+    "continueExploring": "Lanjut jelajahi",
+    "keepReading": "Lanjut baca",
+    "relatedGuides": "Panduan RabClip terkait",
+    "read": "Baca"
+  },
+  "links": {
+    "blog_tiktok_publishing_is_live": {
+      "eyebrow": "Product update",
+      "title": "TikTok publishing is now live in RabClip",
+      "label": "TikTok publishing",
+      "description": "Connect TikTok, publish to TikTok and YouTube together on the web, and schedule ahead on Creator."
+    },
+    "demo": {
+      "label": "Demo",
+      "eyebrow": "Demo",
+      "title": "Lihat clip sungguhan yang dibuat RabClip dari video panjang",
+      "description": "Tonton hasilnya, lalu lompat ke tiap momen di video sumber asli."
+    },
+    "ai_video_clipper": {
+      "label": "Alat clip video AI",
+      "eyebrow": "Clipping video dengan AI",
+      "title": "AI video clipper untuk Shorts, Reels, dan TikTok",
+      "description": "Bagaimana RabClip menemukan momen, menilai kandidat, membingkai wajah, dan menambahkan caption."
+    },
+    "youtube_shorts_clipper": {
+      "label": "Clipper YouTube Shorts",
+      "eyebrow": "YouTube ke Shorts",
+      "title": "Ubah video YouTube panjang jadi Shorts",
+      "description": "Alur praktis untuk memilih, memberi caption, membingkai ulang, dan meninjau clip."
+    },
+    "open_source_video_clipper": {
+      "label": "Clipper open source",
+      "eyebrow": "Open Source",
+      "title": "Video clipper open source yang bisa kamu kendalikan",
+      "description": "Apa yang berubah saat host sendiri: kendali, penyedia model, dan infrastruktur."
+    },
+    "blog_self_host_rabclip_docker": {
+      "label": "Panduan host sendiri",
+      "eyebrow": "Panduan Host Sendiri",
+      "title": "Host sendiri RabClip dengan Docker Compose",
+      "description": "Kebutuhan, variabel environment, boot pertama, penyiapan yang sepenuhnya lokal, dan pemeriksaan produksi."
+    },
+    "blog_rabclip_vs_opusclip_klap_vizard": {
+      "eyebrow": "Comparison",
+      "title": "RabClip vs OpusClip vs Klap vs Vizard",
+      "label": "RabClip vs OpusClip, Klap, Vizard",
+      "description": "Free plans, price per hour or clip, exports and publishing across four AI clippers."
+    },
+    "blog_free_opusclip_alternatives": {
+      "eyebrow": "Comparison",
+      "title": "Best free OpusClip alternatives",
+      "label": "Free OpusClip alternatives",
+      "description": "What the free tiers of hosted clippers include, and open-source tools with no watermark."
+    },
+    "blog_rabclip_vs_opusclip": {
+      "label": "RabClip vs OpusClip",
+      "eyebrow": "Perbandingan",
+      "title": "RabClip vs OpusClip: perbandingan bersumber",
+      "description": "Model harga, deployment, watermark, dan alur kerja, dengan setiap klaim tertaut ke sumber."
+    },
+    "blog_best_free_opusclip_alternative": {
+      "label": "Alternatif OpusClip yang di-host sendiri",
+      "eyebrow": "Perbandingan",
+      "title": "Alternatif OpusClip gratis terbaik yang di-host sendiri",
+      "description": "Kapan clipper open source yang di-host sendiri lebih tepat daripada alat berbasis kredit."
+    },
+    "blog_rabclip_vs_supo_live": {
+      "label": "RabClip vs supo.live",
+      "eyebrow": "Perbandingan",
+      "title": "RabClip vs supo.live: kendali open source",
+      "description": "Bandingkan host sendiri, AI clipping, dan alur edit sebelum memilih alat video."
+    },
+    "sign_up": {
+      "label": "Mulai buat clip"
+    },
+    "pricing": {
+      "label": "Harga"
+    },
+    "affiliate": {
+      "label": "Afiliasi"
+    },
+    "status": {
+      "label": "Status layanan"
+    },
+    "privacy": {
+      "label": "Privasi"
+    },
+    "terms": {
+      "label": "Ketentuan"
+    },
+    "blog": {
+      "label": "Semua artikel"
+    },
+    "changelog": {
+      "label": "Catatan perubahan"
+    },
+    "blog_podcast_to_shorts": {
+      "eyebrow": "Klip podcast",
+      "title": "Ubah video podcast menjadi Shorts dan Reels",
+      "label": "Podcast ke Shorts",
+      "description": "Pilih gagasan yang utuh, perbaiki subtitle, dan bandingkan klip nyata dengan rekaman aslinya."
+    },
+    "blog_find_best_moments_in_video": {
+      "eyebrow": "Pilihan highlight",
+      "title": "Temukan momen terbaik di video panjang",
+      "label": "Temukan highlight video",
+      "description": "Gunakan daftar cek praktis untuk hook, konteks, klimaks, dan batas potong yang rapi."
+    },
+    "blog_twitch_vod_to_shorts": {
+      "eyebrow": "Klip stream",
+      "title": "Ubah VOD Twitch jadi klip TikTok dan Shorts",
+      "label": "VOD Twitch ke Shorts",
+      "description": "Tinjau highlight lisan, jaga konteks gameplay, dan ekspor klip vertikal."
+    },
+    "blog_how_to_make_money_clipping": {
+      "eyebrow": "Hasilkan uang dari clipping",
+      "title": "Cara menghasilkan uang dari clipping",
+      "label": "Hasilkan uang dari clipping",
+      "description": "Cara kerja bayaran Whop Content Rewards, retainer klien, dan aturan platform—lengkap dengan kalkulator interaktif."
+    },
+    "blog_how_to_clip_gta_6": {
+      "eyebrow": "Clipping GTA 6",
+      "title": "Cara membuat klip GTA 6",
+      "label": "Klip GTA 6",
+      "description": "Bayaran kampanye clipping, aturan Rockstar Games, dan alur kerja dari VOD ke klip vertikal."
+    },
+    "blog_repurpose_webinar_clips": {
+      "eyebrow": "Webinar repurposing",
+      "title": "Repurpose a webinar into social media clips",
+      "label": "Webinar clips",
+      "description": "Turn audience questions and useful answers into clips with readable slides and captions."
+    },
+    "blog_word_by_word_video_captions": {
+      "eyebrow": "Edit subtitle",
+      "title": "Tambahkan subtitle kata per kata yang rapi ke klip",
+      "label": "Subtitle kata per kata",
+      "description": "Perbaiki transkrip, pilih gaya, dan jaga subtitle tetap bersih dari tombol platform."
+    },
+    "blog_schedule_week_of_youtube_shorts": {
+      "eyebrow": "Publishing workflow",
+      "title": "Create and schedule a week of YouTube Shorts",
+      "label": "Schedule YouTube Shorts",
+      "description": "Build a distinct batch, review each clip, and verify scheduled publication."
+    },
+    "blog_open_source_video_clippers": {
+      "eyebrow": "Open-source comparison",
+      "title": "Compare RabClip, Clips AI, and Auto-Editor",
+      "label": "Open-source video clippers",
+      "description": "Choose an app, Python library, or command-line tool for the editing job you need."
+    },
+    "faq": {
+      "label": "FAQ"
+    },
+    "examples": {
+      "label": "Contoh klip"
+    }
+  },
+  "nav": {
+    "howItWorks": "Cara kerja",
+    "features": "Fitur",
+    "editor": "Editor",
+    "pricing": "Harga",
+    "openSource": "Open Source",
+    "blog": "Blog",
+    "changelog": "Catatan perubahan",
+    "affiliate": "Afiliasi",
+    "signIn": "Masuk",
+    "getStarted": "Coba gratis",
+    "openHosted": "Coba app host",
+    "toggleMenu": "Buka atau tutup menu",
+    "publishing": "Publikasi",
+    "faq": "FAQ",
+    "examples": "Contoh"
+  },
+  "hero": {
+    "badge": "Klip pertama gratis, tanpa kartu · Tanpa watermark · Ada di iPhone",
+    "titleLine1": "Video panjang jadi",
+    "titleLine2": "klip siap unggah.",
+    "body": "Tempel tautan YouTube, Twitch, atau Kick, atau unggah file sendiri. RabClip memilih momen terbaik, memotong 9:16 mengikuti pembicara, menambahkan subtitle kata per kata, lalu memposting langsung ke YouTube Shorts dan TikTok.",
+    "startClipping": "Buat klip pertama gratis",
+    "useHosted": "Coba aplikasi host",
+    "viewSource": "Host sendiri di GitHub",
+    "appStoreAria": "Unduh RabClip di App Store",
+    "appStoreAlt": "Unduh di App Store",
+    "productHuntAlt": "RabClip - Ubah video panjang jadi klip vertikal bersubtitle | Product Hunt",
+    "sources": {
+      "upload": "File Anda sendiri",
+      "label": "Mendukung"
+    },
+    "publishTo": "Posting ke",
+    "stage": {
+      "howMade": "Lihat cara klip ini dibuat",
+      "pause": "Jeda klip",
+      "play": "Putar klip",
+      "unmute": "Nyalakan suara",
+      "mute": "Matikan suara",
+      "youtubeShorts": "YouTube Shorts",
+      "scheduled": "Terjadwal",
+      "steps": {
+        "source": "Tempel tautan atau unggah",
+        "clip": "Dapatkan klip 9:16 bersubtitle",
+        "post": "Posting atau jadwalkan"
+      },
+      "longForm": "Video sumber",
+      "captions": "Subtitle kata per kata",
+      "queued": "{count, plural, other {# klip dalam antrean}}"
+    }
+  },
+  "steps": {
+    "eyebrow": "Cara kerja",
+    "title": "Yang terjadi setelah Anda menempel tautan",
+    "items": {
+      "drop": {
+        "title": "Tempel tautan atau unggah file",
+        "description": "Masukkan video YouTube, VOD Twitch atau Kick, atau unggah rekaman Anda sendiri hingga 3 jam."
+      },
+      "gold": {
+        "title": "RabClip memotong dan memberi skor tiap momen",
+        "description": "Setiap kata ditranskrip, ide utuh dipotong tepat di awal dan akhir kalimat, dibingkai ke 9:16, dan diberi skor hingga 100."
+      },
+      "export": {
+        "title": "Edit, unduh, atau jadwalkan",
+        "description": "Rapikan potongan atau subtitle di editor browser, unduh MP4 bersih tanpa watermark, atau jadwalkan langsung ke YouTube Shorts dan TikTok."
+      }
+    }
+  },
+  "film": {
+    "play": "Putar panduan",
+    "pause": "Jeda panduan",
+    "channel": "Channel-mu",
+    "caption": "Konsistensi mengalahkan segalanya. Rutin tayang setiap Senin membuat pendengar podcast ini naik 10x.",
+    "hashtags": "podcast, kreator, pertumbuhan",
+    "progress": {
+      "downloading": "Mengunduh video…",
+      "transcribing": "Mentranskripsi audio…",
+      "finding": "Mencari momen terbaik…",
+      "rendering": "Merender klip {current} dari {total}…"
+    }
+  },
+  "features": {
+    "title": "Bagian paling lama saat membuat klip, beres otomatis",
+    "body": "Pemotongan, framing pembicara, subtitle, dan ekspor berjalan otomatis agar Anda fokus memilih klip terbaik, bukan bolak-balik timeline.",
+    "eyebrow": "Yang dikerjakan RabClip",
+    "captionSample": "Subtitle pas di setiap kata yang diucapkan",
+    "ownFonts": "+ Unggah font sendiri",
+    "scores": {
+      "hook": "Hook",
+      "engagement": "Keterlibatan",
+      "value": "Nilai",
+      "shareability": "Daya bagi"
+    },
+    "presets": {
+      "shorts": "YouTube Shorts",
+      "tiktok": "TikTok",
+      "reels": "Instagram Reels",
+      "broll": "B-roll stok opsional dari Pexels"
+    },
+    "items": {
+      "reframe": {
+        "title": "Crop 9:16 mengikuti pembicara",
+        "description": "Mengikuti siapa pun yang sedang berbicara lintas perpindahan adegan, menumpuk panggilan dua orang dengan rapi, dan menjaga slide atau grafik tetap terbaca."
+      },
+      "captions": {
+        "title": "Subtitle kata per kata",
+        "description": "Menyorot setiap kata tepat saat diucapkan di 99+ bahasa yang terdeteksi otomatis, serta tidak menumpuk di atas subtitle bawaan video."
+      },
+      "virality": {
+        "title": "Diurutkan dari hook dan isinya",
+        "description": "Setiap klip diberi skor hingga 100 untuk hook, keterlibatan, nilai, dan daya baginya, sehingga klip terkuat langsung muncul paling atas."
+      },
+      "hooks": {
+        "title": "Judul hook pembuka",
+        "description": "Menambahkan judul singkat di detik awal untuk menarik perhatian, ditempatkan jauh dari wajah pembicara dan tampilan UI game."
+      },
+      "templates": {
+        "title": "Gaya subtitle yang bisa dipakai ulang",
+        "description": "Mulai dari gaya bawaan atau unggah font .ttf atau .otf sendiri agar semua klip konsisten dengan tampilan kanal Anda."
+      },
+      "export": {
+        "title": "Siap untuk semua platform, tanpa watermark",
+        "description": "Ekspor MP4 9:16 siap unggah untuk Shorts, TikTok, dan Reels, dengan B-roll Pexels opsional dan tanpa watermark RabClip."
+      }
+    }
+  },
+  "dynamicEdits": {
+    "eyebrow": "Edit dinamis",
+    "title": "Dari potongan podcast bersih sampai edit berenergi tinggi",
+    "body": "Pilih seberapa ramai gaya editnya: Mati, Halus, Tegas, atau Maks. RabClip menambahkan zoom, subtitle animasi, efek suara, dan musik latar yang cocok. Ganti level di bawah saat video diputar.",
+    "switcherLabel": "Intensitas edit",
+    "intensity": {
+      "off": {
+        "label": "Mati",
+        "description": "Hanya potongan bersih dan template subtitle Anda. Tanpa zoom, efek suara, atau musik."
+      },
+      "subtle": {
+        "label": "Halus",
+        "description": "Nuansa podcast rapi dengan pergeseran frame halus sesekali dan musik latar pelan."
+      },
+      "bold": {
+        "label": "Tegas",
+        "description": "Punch-in ala Hormozi, subtitle kata per kata dengan kotak kata kunci, dan efek ketukan ringan di potongan."
+      },
+      "max": {
+        "label": "Maksimal",
+        "description": "Subtitle tebal ala MrBeast, punch-in lebih sering, kilatan saat potong, efek suara, dan musik latar penuh."
+      }
+    },
+    "player": {
+      "label": "Klip dengan intensitas {intensity}",
+      "play": "Putar",
+      "pause": "Jeda",
+      "mute": "Bisukan",
+      "unmute": "Nyalakan suara",
+      "tapForSound": "Ketuk untuk suara"
+    },
+    "broll": {
+      "title": "Intensitas Maks + B-roll",
+      "caption": "Cuplikan tambahan dari episode asli mengisi penuh layar 9:16 tanpa mengecil jadi garis horizontal, lengkap dengan subtitle, efek suara, dan musik."
+    },
+    "points": {
+      "captions": {
+        "title": "Subtitle animasi yang hidup",
+        "description": "Sorot kata kunci dalam kotak, tampilkan emoji yang pas, atau taruh teks pembuka besar di belakang pembicara. Kata kasar otomatis disensor bunyi dan ditulis f***."
+      },
+      "motion": {
+        "title": "Zoom tepat di kalimat penting",
+        "description": "RabClip menemukan baris yang paling kuat di transkrip lalu melakukan zoom, potong lebih dekat, atau kilatan pas di penyampaiannya."
+      },
+      "sound": {
+        "title": "Efek suara dan musik sesuai suasana",
+        "description": "Ketukan dan whoosh pada potongan dipadukan dengan musik latar sesuai suasana klip, dicampur rapi di bawah suara pembicara."
+      },
+      "studio": {
+        "title": "Tetap bisa diubah setelah render",
+        "description": "Ganti intensitas klip yang sudah jadi tanpa mengulang dari awal, atau atur zoom, subtitle, dan audio satu per satu di editor."
+      }
+    },
+    "source": "Kedua klip di atas dibuat oleh RabClip dari <link>{title}</link>."
+  },
+  "editor": {
+    "eyebrow": "Studio bawaan",
+    "title": "Edit setiap klip tanpa pindah aplikasi",
+    "body": "Kebanyakan AI clipper memberi hasil setengah jadi yang tetap harus Anda rapikan di CapCut atau Premiere. Setiap hasil RabClip terbuka di studio browser untuk membetulkan kata, potong ulang, atur framing, dan ekspor dalam hitungan detik.",
+    "tryIt": "Pratinjau interaktif. Klik tab, ganti rasio layar, atau geser slider.",
+    "points": {
+      "timeline": {
+        "title": "Potong dan bagi di timeline",
+        "description": "Pangkas di jalur thumbnail dan gelombang audio, potong di playhead, lalu susun ulang atau hapus bagian. Semua potongan bisa dibatalkan."
+      },
+      "transcript": {
+        "title": "Betulkan salah ketik di transkrip",
+        "description": "Perbaiki nama atau kata yang salah dengar tanpa merusak waktu kemunculan. Subtitle tetap sinkron dengan suara."
+      },
+      "captions": {
+        "title": "Kontrol penuh gaya subtitle",
+        "description": "Atur font, warna, ukuran, posisi layar, dan sorotan kata aktif, lalu simpan jadi template untuk klip berikutnya."
+      },
+      "framing": {
+        "title": "Geser, zoom, dan rasio manual",
+        "description": "Seret crop untuk memusatkan subjek, perbesar, atau ganti antara 9:16 vertikal, 1:1 persegi, dan 16:9 asli."
+      },
+      "audio": {
+        "title": "Pengaturan audio dan warna",
+        "description": "Atur volume atau bisukan suara, serta sesuaikan kecerahan, kontras, saturasi, blur, atau rona tanpa membuat subtitle buram."
+      },
+      "combine": {
+        "title": "Gabungkan beberapa klip",
+        "description": "Pilih dua klip atau lebih lalu gabungkan jadi satu edit baru. Klip asli tetap aman."
+      },
+      "drafts": {
+        "title": "Simpan otomatis dan undo penuh",
+        "description": "Perubahan tersimpan otomatis dengan undo, redo, dan pintasan keyboard, tanpa menimpa klip hasil awal."
+      },
+      "export": {
+        "title": "Ekspor satu per satu atau sekaligus",
+        "description": "Render di browser atau di latar belakang untuk Shorts, TikTok, dan Reels, satu klip atau semuanya sekaligus."
+      }
+    }
+  },
+  "live": {
+    "eyebrow": "Klip live",
+    "title": "Klip stream-mu selagi masih live.",
+    "body": "Tempel tautan channel-mu di tengah stream. RabClip menemukan momen terbaik dari yang sudah tayang, jadi klipmu siap sebelum kamu offline.",
+    "points": {
+      "newest": "Mengklip bagian terbaru stream: 15 menit sampai 2 jam terakhir, atau semua sejauh ini",
+      "follow": "Nyalakan “Terus klip” dan batch klip baru datang setiap 30 menit sampai stream selesai",
+      "platforms": "Bisa untuk live stream di YouTube, Twitch, dan Kick",
+      "plan": "Termasuk di {plan}. Hanya menit yang kamu klip yang terpakai"
+    },
+    "stage": {
+      "live": "Live",
+      "finding": "Mencari momen",
+      "found": "Klip ditemukan",
+      "clipsSoFar": "Klip sejauh ini",
+      "pause": "Jeda animasi klip live",
+      "play": "Putar animasi klip live"
+    }
+  },
+  "publish": {
+    "eyebrow": "Publikasi & penjadwalan",
+    "title": "Jadwalkan klip seminggu dalam sekali duduk",
+    "body": "Hubungkan kanal YouTube dan akun TikTok Anda sekali saja. Tinjau judul dan takarir buatan AI, masukkan tiap klip ke kalender, dan RabClip memposting tepat waktu meski laptop Anda tertutup.",
+    "platforms": {
+      "youtube": "YouTube Shorts",
+      "tiktok": "TikTok",
+      "instagram": "Instagram Reels",
+      "tiktokShort": "TikTok",
+      "instagramShort": "Instagram",
+      "live": "Aktif",
+      "soon": "Segera hadir"
+    },
+    "points": {
+      "schedule": {
+        "title": "Posting sekarang atau isi kalender",
+        "description": "Posting langsung di Pro, atau antrekan klip beberapa hari di Creator lalu geser jadwal di kalender kapan saja."
+      },
+      "drafts": {
+        "title": "Judul dan deskripsi sudah disiapkan",
+        "description": "RabClip menyusun draf judul, takarir, dan tagar dari transkrip agar Anda tinggal menyunting, bukan mengetik dari nol."
+      },
+      "learn": {
+        "title": "Belajar dari tayangan asli Anda",
+        "description": "Jumlah tayangan tersinkron dari kanal Anda sehingga RabClip tahu hook dan topik mana yang paling ditonton audiens Anda."
+      }
+    },
+    "plan": "Publikasi langsung ke YouTube Shorts dan TikTok sudah masuk di Pro. Penjadwalan dan kalender tersedia di Creator dan Team.",
+    "calendar": {
+      "week": "Minggu ini",
+      "published": "Terbit",
+      "scheduled": "Terjadwal",
+      "soon": "Segera"
+    }
+  },
+  "pricing": {
+    "title": "Bayar per jam video sumber, bukan per klip",
+    "body": "Buat klip pertama gratis dari video Anda sendiri, tanpa kartu. Paket host mulai ${price}/bulan tanpa watermark, atau host sendiri seharga $0.",
+    "popular": "Paling populer",
+    "period": {
+      "forever": "selamanya",
+      "month": "/bulan",
+      "year": "/tahun"
+    },
+    "generationsPerMonth": "{count} generasi per bulan",
+    "selfHost": {
+      "description": "Jalankan RabClip di komputer sendiri dengan Docker. Gratis untuk pemakaian pribadi dan kreator solo.",
+      "features": {
+        "crop": "Crop yang berpusat pada wajah",
+        "subtitles": "Subtitle sinkron per kata",
+        "virality": "Skor viral",
+        "exports": "Semua preset ekspor",
+        "source": "Akses kode sumber penuh"
+      },
+      "cta": "Lihat di GitHub",
+      "setup": "Memerlukan Docker dan perangkat sendiri. Pemrosesan berjalan lokal tanpa API key atau layanan berbayar."
+    },
+    "pro": {
+      "description": "Untuk unggahan mingguan, podcast, dan posting klip rutin.",
+      "cta": "Mulai dengan Pro"
+    },
+    "scale": {
+      "description": "Untuk kreator harian yang butuh 1080p, penjadwalan otomatis, dan agen AI.",
+      "cta": "Mulai dengan Creator"
+    },
+    "hosted": {
+      "tracking": "Pelacakan wajah, caption, dan skor viral",
+      "broll": "Overlay B-roll",
+      "templates": "Template caption",
+      "exports": "Preset ekspor platform",
+      "youtube3h": "Video YouTube sampai 3 jam",
+      "priority": "Pemrosesan prioritas",
+      "earlyAccess": "Akses awal ke fitur baru"
+    },
+    "clipsNote": "Video 1 jam memakai 1 jam jatah bulanan Anda, baik menghasilkan 4 klip maupun 15 klip. Tidak pernah ada watermark.",
+    "selfHostNote": "Ingin menjalankannya di server atau laptop sendiri?",
+    "selfHostGuide": "Baca panduan self-host dengan Docker",
+    "billedYearly": "${price}/bln, ditagih tahunan",
+    "usageExample": {
+      "videos": "Sekitar {count} video berdurasi setengah jam per bulan. Masing-masing jadi beberapa klip."
+    },
+    "publishPlatforms": "Publikasikan klip ke YouTube Shorts dan TikTok",
+    "schedulingPlatforms": "Jadwalkan klip ke YouTube Shorts dan TikTok",
+    "schedulingSoon": "Penjadwalan ke Instagram",
+    "team": {
+      "badge": "Tim & Agensi",
+      "description": "Dirancang untuk agensi clipping, jaringan podcast, dan kreator yang bekerja bersama editor.",
+      "seatAddon": "Termasuk {seats} kursi · +${price}/kursi ekstra (+{hours} jam)",
+      "seatsLabel": "{count} kursi",
+      "decreaseSeats": "Kurangi kursi",
+      "increaseSeats": "Tambah kursi",
+      "cta": "Mulai paket Team",
+      "features": {
+        "pooledHours": "{hours} jam video bersama/bulan",
+        "seats": "{seats} kursi dengan perpustakaan klip bersama",
+        "quality": "Klip Full HD {resolution} · video hingga {hours} jam",
+        "sharedWorkspace": "Penjadwalan sosial & {aiEdits} edit AI bersama/bln",
+        "roles": "Peran Pemilik, Admin & Anggota + konkurensi lebih tinggi",
+        "aiEdits": "{aiEdits} edit AI bersama/bln"
+      }
+    },
+    "limits": {
+      "monthly": "Video per bulan",
+      "perVideo": "Durasi maks. per video"
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Yang paling sering ditanyakan",
+    "body": "Jawaban singkat dan jelas soal biaya, cara pemotongan, watermark, bahasa, dan self-hosting.",
+    "items": {
+      "sources": {
+        "question": "Video apa saja yang bisa di-clip?",
+        "answer": "Tempel tautan YouTube, VOD atau klip Twitch dan Kick, atau unggah file video sendiri (hingga 60 GB di Pro dan 90 GB di Creator atau Team). Di Creator dan Team kamu juga bisa meng-clip stream saat masih live. Cocok untuk podcast, wawancara, livestream, vlog, gameplay, dan webinar."
+      },
+      "selection": {
+        "question": "Bagaimana RabClip memilih bagian yang dipotong?",
+        "answer": "Audio ditranskrip kata per kata, lalu AI mencari cerita utuh dan pernyataan lengkap yang dibuka dan ditutup pada kalimat penuh, kemudian memberi skor hingga 100 untuk hook, keterlibatan, nilai, dan daya baginya. Anda tetap bisa memangkas, membagi, atau menggabungkan klip di editor."
+      },
+      "minutes": {
+        "question": "Bagaimana hitungan jam bulanan? Apakah dihitung per klip?",
+        "answer": "Tidak. Paket menghitung durasi video sumber, bukan jumlah klip yang keluar. Pro memberi {proHours} jam per bulan dan Creator {creatorHours} jam, direset tiap bulan termasuk untuk paket tahunan. Video 30 menit memakai 30 menit meski menghasilkan 3 atau 15 klip. Durasi maksimal per video adalah {proMinutes} menit di Pro dan {creatorMinutes} menit di Creator."
+      },
+      "publishing": {
+        "question": "Bisakah RabClip langsung posting ke YouTube, TikTok, dan Instagram?",
+        "answer": "Posting langsung ke YouTube Shorts dan TikTok sudah aktif di Pro, dan penjadwalan dengan kalender tersedia di Creator dan Team. Publikasi Instagram Reels segera hadir. Sementara ini, ekspor dengan preset Reels lalu unggah sendiri."
+      },
+      "watermark": {
+        "question": "Apakah klip saya akan diberi watermark RabClip?",
+        "answer": "Tidak pernah. Tidak di klip pertama gratis, tidak di Pro atau Creator, dan tidak saat self-host. Tidak ada tahap watermark di pipeline render kami."
+      },
+      "languages": {
+        "question": "Bahasa apa saja yang didukung RabClip?",
+        "answer": "RabClip mendukung banyak bahasa lisan lewat model Whisper lokal yang Anda pasang. Bahasa terdeteksi otomatis, dan klip serta subtitle tetap mengikuti bahasa video Anda."
+      },
+      "selfHost": {
+        "question": "Apakah self-host RabClip benar-benar gratis?",
+        "answer": "Ya untuk penggunaan nonkomersial, fork, dan kreator perorangan yang membuat klip untuk kanal monetisasi mereka sendiri. Anda menyediakan perangkat; pemrosesan berjalan lokal tanpa API key atau layanan berbayar. Perusahaan, agensi, pekerjaan klien, dan hosting berbayar memerlukan izin tertulis terlebih dahulu dari Shiori LLC."
+      },
+      "cancel": {
+        "question": "Bisakah coba dulu sebelum bayar dan berhenti kapan saja?",
+        "answer": "Ya. Setiap akun baru mendapat klip pertama gratis dari videonya sendiri, tanpa kartu kredit. Jika berlangganan, Anda bisa ganti paket atau berhenti kapan saja di Pengaturan, atau lewat App Store jika berlangganan dari iPhone."
+      }
+    }
+  },
+  "openSource": {
+    "badge": "Lisensi Kode Sumber Nonkomersial RabClip",
+    "title": "Kode sumber lengkap, siap di-host sendiri",
+    "body": "Lebih suka pakai perangkat sendiri? Clone repo dan jalankan RabClip secara lokal dengan Docker Compose. Transkripsi dan pemilihan klip tetap di komputer Anda, tanpa API key atau layanan berbayar. Gratis untuk pemakaian pribadi dan kreator solo.",
+    "commandLabel": "host sendiri",
+    "comment": "# tidak perlu API key — pemrosesan lokal",
+    "facts": {
+      "license": "Gratis untuk self-host dan fork bagi penggunaan nonkomersial serta kreator perorangan untuk kanal monetisasi milik sendiri. Perusahaan, agensi, pekerjaan untuk klien, dan hosting berbayar memerlukan izin tertulis terlebih dahulu dari Shiori LLC.",
+      "docker": "Jalan dengan satu perintah docker compose (API, worker, frontend, Postgres, dan Redis sudah termasuk)",
+      "models": "Tidak perlu kunci penyedia; transkripsi dan pemilihan klip berjalan lokal"
+    },
+    "ready": "RabClip berjalan di localhost:3107"
+  },
+  "guides": {
+    "eyebrow": "Panduan & perbandingan",
+    "title": "Panduan praktis untuk podcast, stream, dan self-hosting",
+    "body": "Panduan langsung ke inti soal memotong rekaman panjang, menjalankan RabClip dengan Docker, dan membandingkannya dengan alat lain.",
+    "read": "Baca panduan"
+  },
+  "cta": {
+    "title": "Coba di video terakhir Anda. Klip pertama gratis.",
+    "body": "Tempel tautan YouTube, Twitch, atau Kick, atau unggah file. Tanpa kartu kredit untuk klip pertama, tanpa watermark, atau host sendiri gratis untuk pemakaian pribadi dan kreator solo."
+  },
+  "faqPage": {
+    "title": "Bahasa, subtitle, dan klip",
+    "metaTitle": "FAQ: Bahasa yang didukung dan pemrosesan video",
+    "intro": "Temukan bahasa video Anda dan jawaban tentang transkrip, subtitle, serta cara RabClip memproses video.",
+    "topics": "Topik FAQ",
+    "sections": {
+      "languages": "Bahasa yang didukung",
+      "processing": "Subtitle dan pemrosesan",
+      "general": "Memulai dan paket"
+    },
+    "languageBadge": "Lebih dari 99 bahasa lisan",
+    "languageIntro": "RabClip memakai deteksi ucapan lokal dan subtitle untuk menemukan klip dan menjaga bahasanya tetap sama dengan sumber. Cakupan bahasa bergantung pada model Whisper yang terpasang di komputer Anda.",
+    "searchLabel": "Temukan bahasa Anda",
+    "searchPlaceholder": "Cari dalam bahasa Anda atau bahasa Inggris…",
+    "resultCount": "{count} dari {total} bahasa dan varian",
+    "listLabel": "Bahasa lisan dan varian regional yang didukung",
+    "noResults": "Tidak ada bahasa yang cocok dalam daftar ini. Coba nama bahasa dalam bahasa Inggris. Jika tetap tidak ditemukan, bahasa tersebut tidak terdaftar sebagai bahasa yang didukung transkripsi yang dihosting.",
+    "sourceNote": "Ini adalah daftar bahasa Universal-2 yang dipublikasikan, termasuk varian regional. Akurasi dan deteksi pembicara berbeda menurut bahasa dan rekaman.",
+    "sourceLink": "Baca panduan self-hosting",
+    "mandarin": "Bahasa Mandarin",
+    "viewAll": "Lihat semua FAQ",
+    "viewLanguages": "Lihat semua bahasa yang didukung",
+    "items": {
+      "detection": {
+        "question": "Apakah saya perlu memilih bahasa sebelum mengunggah?",
+        "answer": "Tidak. Aplikasi yang dihosting mendeteksi bahasa lisan setiap video secara otomatis. Mengubah bahasa antarmuka tidak mengubah transkripsi. Ucapan yang jelas dengan sedikit kebisingan latar membantu deteksi yang tepat."
+      },
+      "translation": {
+        "question": "Bisakah RabClip menerjemahkan atau mengisi suara video saya?",
+        "answer": "RabClip membuat transkrip dan subtitle dalam bahasa yang diucapkan dalam video. Terjemahan subtitle otomatis dan sulih suara belum menjadi bagian dari alur pembuatan klip saat ini. Anda dapat memperbaiki teks subtitle di editor sebelum mengekspor."
+      },
+      "mixed": {
+        "question": "Bagaimana jika video berganti-ganti bahasa?",
+        "answer": "Alur yang dihosting mendeteksi bahasa utama. Subtitle yang akurat tidak dijamin jika pembicara berganti bahasa dalam satu video. Untuk hasil lebih andal, gunakan rekaman dengan satu bahasa utama dan periksa subtitle sebelum menerbitkan."
+      },
+      "accuracy": {
+        "question": "Apakah semua bahasa yang didukung sama akuratnya?",
+        "answer": "Tidak. Kualitas transkripsi bergantung pada bahasa, aksen, kebisingan latar, dan ucapan yang tumpang tindih. Dukungan bahasa tidak menjamin subtitle atau deteksi pembicara yang sempurna. Periksa klip, terutama nama, istilah khusus, dialek, dan bahasa yang lebih jarang digunakan."
+      },
+      "interface": {
+        "question": "Apakah bahasa video sama dengan bahasa antarmuka aplikasi?",
+        "answer": "Keduanya terpisah. Antarmuka tersedia dalam bahasa Inggris, Spanyol, Portugis, Jerman, Mandarin, dan Indonesia. Video Anda dapat menggunakan bahasa lisan apa pun dalam daftar di atas, terlepas dari bahasa antarmuka yang dipilih."
+      },
+      "fonts": {
+        "question": "Mengapa sebagian karakter subtitle terlihat salah atau memakai font lain?",
+        "answer": "Bahasa transkripsi dapat didukung meskipun font subtitle yang dipilih tidak memiliki karakternya. Periksa informasi bahasa di samping setiap font pada pemilih font dan pilih font yang mencakup aksara Anda. Periksa klip yang telah dirender sebelum mengekspor."
+      },
+      "cleanup": {
+        "question": "Apakah penghapusan kata pengisi berfungsi untuk semua bahasa?",
+        "answer": "Pembersihan menggunakan daftar kata pengisi khusus untuk bahasa Inggris, Jerman, dan Prancis. Bahasa lain memakai daftar kecil bunyi keraguan bersama. Anda dapat menyesuaikan kata yang difilter atau menonaktifkan penghapusan kata pengisi. Penghapusan jeda panjang diatur secara terpisah."
+      },
+      "providers": {
+        "question": "Apakah hosting mandiri mendukung bahasa yang sama?",
+        "answer": "Cakupan bahasa bergantung pada model Whisper lokal yang Anda pasang. RabClip mendeteksi bahasa yang diucapkan secara lokal, dan klip serta subtitle tetap mengikuti bahasa video Anda. Subtitle yang sudah ada di video sumber juga tetap memakai bahasa sumbernya."
+      }
+    }
+  }
+}

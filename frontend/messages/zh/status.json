@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "服务状态",
+    "description": "RabClip 的当前服务状态和事件更新。"
+  },
+  "title": "服务状态",
+  "intro": "RabClip 托管服务的最新状态。",
+  "unavailable": "服务状态暂时无法获取。请稍后再查看。",
+  "states": {
+    "operational": "正常",
+    "degraded": "性能下降",
+    "outage": "中断",
+    "maintenance": "维护",
+    "unknown": "未知"
+  },
+  "lastUpdated": "最近更新：",
+  "timezone": "（苏黎世）",
+  "back": "返回 RabClip",
+  "maintenance": {
+    "heading": "计划维护",
+    "scheduled": "已计划",
+    "inProgress": "进行中",
+    "bannerLabel": "计划维护",
+    "scheduledFor": "计划维护：{range}（苏黎世时间）",
+    "activeUntil": "维护进行中，预计 {time} 结束（苏黎世时间）",
+    "viewStatus": "查看状态页面"
+  }
+}

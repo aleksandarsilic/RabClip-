@@ -1,0 +1,9 @@
+# The backend image also builds the local Rust engine from `../rust`, which is
+# passed as a named build context. Keep Cargo output and media scratch out of it.
+target/
+.git/
+docs/
+*.mp4
+*.mov
+*.mkv
+*.webm

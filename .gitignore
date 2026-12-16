@@ -1,0 +1,34 @@
+﻿.env.local
+.DS_Store
+__pycache__
+*.egg-info
+.coverage
+.next/
+node_modules/
+logs/
+temp/
+.env
+*.m4a
+frontend/e2e/.seed.json
+frontend/playwright-report/
+frontend/test-results/
+
+# local demo / scratch artifacts (not for the repo)
+backend/demo_clips/
+backend/demo_clips_*.log
+backend/run_demo.py
+
+# Private deployment settings and provider research
+.env.*
+!.env.example
+output/provider-guide*/
+docs/youtube-provider-registry*.json
+
+# Local agent checkouts
+.claude/worktrees/
+
+# Rust build artifacts and local clip output
+backend/target/
+rust/target/
+mcp/target/
+rabclip-output/

@@ -1,0 +1,27 @@
+# Rust build output
+target/
+**/*.rs.bk
+
+# Local configuration and secrets
+.env
+.env.local
+.env.*.local
+
+# IDE / OS noise
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Project scratch
+uploads/
+logs/
+temp/
+clips/
+*.log
+
+# Git
+.git/
+.gitignore

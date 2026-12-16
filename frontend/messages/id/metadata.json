@@ -1,0 +1,8 @@
+{
+  "title": "RabClip – Ubah Video Panjang Jadi Shorts & TikTok Bersubtitle",
+  "titleTemplate": "%s | RabClip",
+  "description": "Tempel tautan YouTube, Twitch, atau Kick, atau unggah video Anda. RabClip memotong klip vertikal 9:16 yang mengikuti pembicara, subtitle kata per kata, dan tanpa watermark. Klip pertama gratis.",
+  "openGraphDescription": "Ubah video panjang YouTube, VOD Twitch/Kick, dan file unggahan jadi klip 9:16 bersubtitle tanpa watermark. Klip pertama gratis, atau host sendiri dengan Docker.",
+  "twitterDescription": "Ubah video panjang jadi Shorts dan TikTok 9:16 bersubtitle tanpa watermark. Klip pertama gratis, atau host sendiri dengan Docker.",
+  "category": "perangkat lunak video"
+}

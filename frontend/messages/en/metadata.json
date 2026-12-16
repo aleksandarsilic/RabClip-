@@ -1,0 +1,8 @@
+{
+  "title": "RabClip – Turn Long Videos into Captioned Shorts & TikToks",
+  "titleTemplate": "%s | RabClip",
+  "description": "Paste a YouTube, Twitch, or Kick link or upload a video. RabClip cuts vertical 9:16 clips with speaker tracking, word-by-word captions, and zero watermarks. First clip free.",
+  "openGraphDescription": "Turn long YouTube videos, Twitch/Kick VODs, and uploads into captioned 9:16 clips with zero watermarks. First clip free, or self-host with Docker.",
+  "twitterDescription": "Turn long videos into captioned 9:16 Shorts and TikToks with zero watermarks. First clip free, or self-host with Docker.",
+  "category": "video software"
+}

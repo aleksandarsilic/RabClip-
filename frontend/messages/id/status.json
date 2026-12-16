@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Status layanan",
+    "description": "Status layanan terkini dan pembaruan insiden RabClip."
+  },
+  "title": "Status layanan",
+  "intro": "Pembaruan untuk layanan RabClip yang di-host.",
+  "unavailable": "Status layanan sedang tidak tersedia. Coba lagi nanti, ya.",
+  "states": {
+    "operational": "Normal",
+    "degraded": "Terganggu",
+    "outage": "Gangguan",
+    "maintenance": "Pemeliharaan",
+    "unknown": "Tidak diketahui"
+  },
+  "lastUpdated": "Terakhir diperbarui:",
+  "timezone": "(Zurich)",
+  "back": "Kembali ke RabClip",
+  "maintenance": {
+    "heading": "Pemeliharaan terjadwal",
+    "scheduled": "Terjadwal",
+    "inProgress": "Sedang berlangsung",
+    "bannerLabel": "Pemeliharaan terjadwal",
+    "scheduledFor": "Pemeliharaan terjadwal: {range} (waktu Zurich)",
+    "activeUntil": "Pemeliharaan sedang berlangsung hingga {time} (waktu Zurich)",
+    "viewStatus": "Lihat halaman status"
+  }
+}

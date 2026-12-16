@@ -1,0 +1,57 @@
+[package]
+name = "rabclip-backend"
+version = "0.1.0"
+edition = "2021"
+description = "RabClip backend — turn long videos into viral short clips, locally and without API keys."
+license = "LicenseRef-RabClip-Noncommercial-1.1"
+readme = "README.md"
+
+[[bin]]
+name = "rabclip-backend"
+path = "src/main.rs"
+
+[[bin]]
+name = "rabclip-worker"
+path = "src/bin/worker.rs"
+
+[lib]
+name = "rabclip_backend"
+path = "src/lib.rs"
+
+[dependencies]
+aes-gcm = "0.10"
+axum = { version = "0.8", features = ["multipart"] }
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+dotenvy = "0.15"
+hex = "0.4"
+hmac = "0.12"
+include_dir = "0.7"
+percent-encoding = "2"
+rand = "0.8"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+subtle = "2"
+sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio", "postgres", "tls-rustls", "chrono", "json", "macros"] }
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.6", features = ["cors", "trace", "fs"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+unicode-general-category = "1"
+unicode-normalization = "0.1"
+unicode-width = "0.2"
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+redis = { version = "1.8.4", features = ["tokio-comp"] }
+async-stream = "0.3.6"
+futures-util = "0.3.34"
+rabclip-core = { path = "../rust" }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tempfile = "3"

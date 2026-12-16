@@ -1,0 +1,21 @@
+{
+  "brand": "RabClip",
+  "makeYourOwn": "自己做一段",
+  "unavailableTitle": "此链接不可用",
+  "unavailable": "此分享链接不可用",
+  "createOwn": "创建你自己的片段",
+  "eyebrow": "分享的生成",
+  "summary": "{count, plural, one {# 个片段} other {# 个片段}} · {duration} 精彩内容",
+  "topVirality": "最高传播潜力分数",
+  "ctaTitle": "把你的长视频做成这样的片段。",
+  "ctaBody": "RabClip 找出最精彩的时刻，框住说话的人，并写好字幕。开源，可免费自行部署。",
+  "try": "试用 RabClip",
+  "workflowBadge": {
+    "series": "系列 · {count, plural, one {# 集} other {# 集}}",
+    "topic": "话题：{topic}",
+    "recap": "回顾",
+    "trailer": "预告"
+  },
+  "partLabel": "第 {n} 集",
+  "totalDuration": "共 {duration}"
+}

@@ -1,0 +1,189 @@
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - master
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  serving-rollout:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install nginx for the isolated proxy
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends nginx
+      - name: Exercise readiness, traffic switching, transfer draining and rollback
+        run: |
+          python3 deploy/serving/test_prepare.py
+          python3 deploy/serving/test_switch.py
+
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:15-alpine
+        env:
+          POSTGRES_DB: rabclip
+          POSTGRES_USER: rabclip
+          POSTGRES_PASSWORD: rabclip_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U rabclip -d rabclip"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      DATABASE_URL: postgresql://rabclip:rabclip_password@127.0.0.1:5432/rabclip
+      REDIS_HOST: 127.0.0.1
+      REDIS_PORT: 6379
+      SELF_HOST: "true"
+      BACKEND_AUTH_SECRET: rabclip_test_secret
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Install media test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends ffmpeg
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.9.8
+      - name: Install fx runtime dependencies
+        run: cd backend/src/fx_runtime && deno install --frozen
+      - name: Check backend formatting and lints
+        run: cd backend && cargo fmt --all -- --check && cargo clippy --all-targets -- -D warnings
+      - name: Run backend tests
+        run: cd backend && cargo test --all-targets
+      - name: Run fx runtime tests
+        run: cd backend/src/fx_runtime && deno task test
+
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Check formatting and lints
+        run: cd rust && cargo fmt --all -- --check && cargo clippy --all-targets -- -D warnings
+      - name: Run Rust unit tests
+        run: cd rust && cargo test --all-targets
+
+  frontend:
+    runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_SELF_HOST: "true"
+      BACKEND_AUTH_SECRET: rabclip_test_secret
+      BETTER_AUTH_SECRET: rabclip_better_auth_test_secret
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: frontend/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.23.4"
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - name: Install frontend dependencies
+        run: cd frontend && pnpm install --frozen-lockfile
+      - name: Lint and type-check frontend
+        run: cd frontend && pnpm run lint && pnpm run typecheck
+      - name: Run frontend unit tests
+        run: cd frontend && pnpm run test:coverage
+      - name: Check the fx-core bundle is up to date
+        run: cd frontend && pnpm run build:fx-core && git diff --exit-code ../backend/src/fx_runtime/fx-core.js
+
+  mcp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Check MCP formatting
+        run: cd mcp && cargo fmt --all -- --check
+      - name: Lint MCP server
+        run: cd mcp && cargo clippy --all-targets -- -D warnings
+      - name: Run MCP server tests
+        run: cd mcp && cargo test --all-targets
+
+  e2e:
+    # Playwright 1.59 does not support ubuntu-latest's Ubuntu 26.04 image.
+    runs-on: ubuntu-24.04
+    needs:
+      - backend
+      - frontend
+    services:
+      postgres:
+        image: postgres:15-alpine
+        env:
+          POSTGRES_DB: rabclip
+          POSTGRES_USER: rabclip
+          POSTGRES_PASSWORD: rabclip_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U rabclip -d rabclip"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      DATABASE_URL: postgresql://rabclip:rabclip_password@127.0.0.1:5432/rabclip
+      TEST_DATABASE_URL: postgresql://rabclip:rabclip_password@127.0.0.1:5432/rabclip
+      REDIS_HOST: 127.0.0.1
+      REDIS_PORT: 6379
+      NEXT_PUBLIC_SELF_HOST: "true"
+      BACKEND_AUTH_SECRET: rabclip_test_secret
+      BETTER_AUTH_SECRET: rabclip_better_auth_test_secret
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: frontend/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.23.4"
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - name: Install frontend dependencies
+        run: cd frontend && pnpm install --frozen-lockfile
+      - name: Install Playwright browsers
+        run: cd frontend && pnpm exec playwright install --with-deps
+      - name: Run Playwright smoke tests
+        run: cd frontend && pnpm run test:e2e
+      - name: Upload Playwright report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            frontend/playwright-report
+            frontend/test-results

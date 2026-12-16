@@ -1,0 +1,8 @@
+{
+  "title": "RabClip – Lange Videos in fertige Shorts & TikToks schneiden",
+  "titleTemplate": "%s | RabClip",
+  "description": "YouTube-, Twitch- oder Kick-Link einfügen oder Video hochladen. RabClip schneidet 9:16-Clips mit Sprecher-Tracking, Wort-für-Wort-Untertiteln und ohne Wasserzeichen. Erster Clip kostenlos.",
+  "openGraphDescription": "Mach aus langen YouTube-Videos, Twitch-/Kick-VODs und Uploads fertige 9:16-Clips ohne Wasserzeichen. Erster Clip kostenlos oder selbst mit Docker hosten.",
+  "twitterDescription": "Lange Videos in 9:16-Shorts und TikToks mit Untertiteln und ohne Wasserzeichen. Erster Clip kostenlos oder per Docker selbst hosten.",
+  "category": "Videosoftware"
+}

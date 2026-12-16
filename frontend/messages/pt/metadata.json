@@ -1,0 +1,8 @@
+{
+  "title": "RabClip – Transforme Vídeos Longos em Shorts e TikToks Legendados",
+  "titleTemplate": "%s | RabClip",
+  "description": "Cole um link do YouTube, Twitch ou Kick ou envie um vídeo. O RabClip corta clipes verticais 9:16 seguindo quem fala, com legendas palavra por palavra e sem marca d'água. Primeiro clipe grátis.",
+  "openGraphDescription": "Transforme vídeos longos do YouTube, VODs da Twitch ou Kick e arquivos seus em clipes 9:16 legendados sem marca d'água. Primeiro clipe grátis ou hospede você mesmo com Docker.",
+  "twitterDescription": "Transforme vídeos longos em Shorts e TikToks 9:16 legendados sem marca d'água. Primeiro clipe grátis ou auto-hospedado com Docker.",
+  "category": "software de vídeo"
+}

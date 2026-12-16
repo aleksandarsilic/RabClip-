@@ -1,0 +1,160 @@
+{
+  "plans": {
+    "pro": {
+      "description": "Para creadores que recortan con constancia cada mes.",
+      "cta": "Mejorar a Pro"
+    },
+    "scale": {
+      "description": "Para creadores que publican cada día.",
+      "cta": "Mejorar a Creator"
+    }
+  },
+  "highlights": {
+    "videos": "{count} videos recortados cada mes",
+    "youtube": "Vídeos de hasta {length} cada uno",
+    "fonts": "Fuentes personalizadas, B-roll y plantillas de subtítulos",
+    "priority": "Procesamiento prioritario",
+    "minutes": "{length} de vídeo al mes",
+    "hd": "Clips en 720p",
+    "fullHd": "Clips en Full HD 1080p",
+    "scheduling": "Publica y programa clips en YouTube y TikTok automáticamente",
+    "live": "Recorta directos mientras ocurren"
+  },
+  "runtime": {
+    "minutes": "{count} min",
+    "hours": "{count} h",
+    "hoursMinutes": "{hours} h {minutes} min"
+  },
+  "perMonth": "/mes",
+  "videosEach": "{count} videos/mes · hasta {length} cada uno",
+  "mostPopular": "Más popular",
+  "currentPlan": "Plan actual",
+  "plansLabel": "Planes",
+  "continueWith": "Continuar con {name}",
+  "openingCheckout": "Abriendo el pago seguro…",
+  "checkoutError": "No pudimos abrir el pago. Inténtalo de nuevo.",
+  "maybeLater": "Quizá después",
+  "prorated": "Confirmas el cambio en Stripe y solo pagas la diferencia prorrateada.",
+  "cancelAnytime": "Cancela cuando quieras · Pago seguro con Stripe",
+  "appStore": "Tu suscripción se administra en el App Store. Puedes cambiar de plan en la app de RabClip para iOS.",
+  "selfHosted": {
+    "title": "Autohospedado",
+    "body": "Ejecuta RabClip en tu computadora, sin suscripción, límite mensual de videos, claves de API ni proveedores de pago. Hay que configurarlo; tú pones el equipo.",
+    "guide": "Guía de autohospedaje"
+  },
+  "upgrade": {
+    "start": {
+      "eyebrow": "Cuando tú quieras",
+      "title": "Convierte videos largos en clips listos para publicar",
+      "body": "Elige un plan alojado y nosotros procesamos, o autohospeda la app de código abierto en tu computadora, gratis."
+    },
+    "limit": {
+      "eyebrow": "Menudo mes",
+      "titleCount": "Ya recortaste los {count} videos de {plan}",
+      "titleAll": "Ya usaste todo lo de {plan}",
+      "bodyRefreshKeep": "Tus minutos se renuevan el {date}. Sigue con {plan}: {length} de vídeo al mes. Este intento no ha usado minutos.",
+      "bodyPeriodKeep": "Tus minutos se renuevan el próximo mes. Sigue con {plan}: {length} de vídeo al mes. Este intento no ha usado minutos.",
+      "bodyRefresh": "Tus minutos se renuevan el {date}. Este intento no ha usado minutos.",
+      "bodyPeriod": "Tus minutos se renuevan el próximo mes. Este intento no ha usado minutos.",
+      "titleShort": "Este vídeo necesita {required} minutos y te quedan {remaining}",
+      "titleMinutes": "Has usado los {length} de {plan} este mes"
+    },
+    "long": {
+      "eyebrow": "Uno largo",
+      "title": "{plan} puede tomar este video de {runtime}",
+      "fallbackPlan": "Un plan más grande",
+      "body": "{plan} admite vídeos de hasta {length}. {next} admite hasta {nextLength}, así que este pasa directamente. Este intento no ha usado minutos.",
+      "bodyNoNext": "{plan} admite vídeos de hasta {length}. Este intento no ha usado minutos."
+    },
+    "fonts": {
+      "eyebrow": "Hazlo tuyo",
+      "title": "Subtítulos con la fuente de tu marca",
+      "body": "Sube cualquier .ttf o .otf y úsala en todos los clips, para que tus shorts se vean como tuyos."
+    },
+    "explore": {
+      "eyebrow": "Más espacio para crear",
+      "title": "Haz más con {plan}",
+      "titleFallback": "Planes para cada creador",
+      "body": "Más vídeo cada mes, clips en Full HD, fuentes más largas y procesamiento prioritario."
+    },
+    "member": {
+      "eyebrow": "Tu límite en {team}",
+      "pausedTitle": "Tu puesto está pausado para vídeos nuevos",
+      "pausedBody": "Un administrador del equipo pausó la generación de vídeo para tu puesto. Pídele que la reactive. Este intento no ha usado minutos.",
+      "title": "Has usado tus {limit} minutos de este mes",
+      "titleShort": "Este vídeo necesita {required} minutos y te quedan {remaining} en tu límite",
+      "bodyRefresh": "Un administrador del equipo fijó tu límite en {limit} minutos al mes. Se renueva el {date}, o pide a un administrador que lo aumente. Este intento no ha usado minutos.",
+      "bodyPeriod": "Un administrador del equipo fijó tu límite en {limit} minutos al mes. Se renueva el próximo mes, o pide a un administrador que lo aumente. Este intento no ha usado minutos."
+    },
+    "teamStart": {
+      "title": "{team} necesita un plan Equipo para crear clips",
+      "body": "Los clips creados aquí usan las horas compartidas del equipo, así que el equipo necesita primero un plan Equipo activo."
+    },
+    "agent": {
+      "eyebrow": "Agent · Creator",
+      "title": "Recorta, planifica y publica con solo pedirlo",
+      "titleUsed": "Ese fue tu último mensaje gratis de Agent",
+      "body": "Agent forma parte de Creator. Dile lo que quieres y crea los clips, organiza tu semana y sigue publicando mientras tú sigues con tu día.",
+      "bodyUsed": "Esperamos que te haya ayudado. Agent forma parte de Creator: sigue donde lo dejaste, con todas tus conversaciones guardadas.",
+      "perks": {
+        "0": "Agent: recorta, edita, programa y publica por ti",
+        "1": "Un calendario de publicaciones que llena y mantiene en orden",
+        "2": "Y todo lo demás de Creator, como Full HD 1080p"
+      }
+    },
+    "preview": {
+      "eyebrow": "Tu clip gratis",
+      "title": "{count, plural, one {Desbloquea el otro clip} other {Desbloquea los otros # clips}}",
+      "body": "Ya están encontrados y esperando. Elige un plan y se hacen aquí mismo, en este proyecto."
+    },
+    "live": {
+      "eyebrow": "Recorte en directo · Creator",
+      "title": "Recorta directos mientras ocurren",
+      "body": "Creator recorta directos de YouTube, Twitch y Kick mientras suceden: la parte más reciente ahora, o una nueva tanda cada media hora hasta que acabe el directo.",
+      "perks": {
+        "0": "Recorta la parte más reciente de un directo que sigue en marcha",
+        "1": "Sigue recortando en directo: clips nuevos cada 30 minutos",
+        "2": "Solo se usan los minutos de directo que recortas"
+      }
+    }
+  },
+  "illustration": {
+    "fitsIn": "cabe en {plan}",
+    "yourVideo": "Tu video",
+    "today": "Hoy",
+    "videosUpFrom": "videos al mes, desde {count}",
+    "videosWith": "videos al mes con {plan}",
+    "sample": "y por eso",
+    "ownFont": "o tu propio .ttf",
+    "serif": "Serif",
+    "display": "Display",
+    "mono": "Mono",
+    "hoursUpFrom": "horas de vídeo al mes, antes {count}",
+    "hoursWith": "horas de vídeo al mes con {plan}"
+  },
+  "creatorCode": {
+    "applied": "Código de creador <mono>{code}</mono>: 20% de descuento en tus primeros 3 meses.",
+    "remove": "Quitar",
+    "prompt": "¿Tienes un código de creador?",
+    "placeholder": "Código de creador",
+    "apply": "Aplicar",
+    "invalid": "Ese código no es válido."
+  },
+  "minutesEach": "{minutes}/mes · {resolution} · hasta {length} cada uno",
+  "perYear": "/año",
+  "monthlyEquivalent": "${price}/mes",
+  "interval": {
+    "label": "Periodo de facturación",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "monthsFree": "{count, plural, one {# mes gratis} other {# meses gratis}}"
+  },
+  "comingSoon": "Próximamente",
+  "teamWorkspaceBody": "{team} usa una suscripción compartida de Equipo. Los propietarios pueden activar el plan o agregar puestos para ampliar las horas mensuales.",
+  "manageTeamSeats": "Gestionar equipo y puestos",
+  "teamAskOwner": "{team} usa una suscripción compartida de Equipo. Pide al propietario del equipo que active el plan o agregue puestos.",
+  "gallery": {
+    "regionLabel": "Clips de ejemplo creados con RabClip",
+    "viewAll": "Más ejemplos"
+  }
+}

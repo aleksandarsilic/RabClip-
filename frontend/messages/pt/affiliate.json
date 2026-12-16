@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Programa de criadores do RabClip: ganhe {percent}% por {months} meses",
+    "description": "Faça vídeos sobre o RabClip e ganhe {percent}% do que seu público paga nos primeiros {months} meses, direto na sua conta bancária pelo Stripe. Seu público ganha 20% de desconto nos primeiros 3 meses."
+  },
+  "badge": "Programa de criadores",
+  "nav": {
+    "label": "Navegação principal",
+    "demo": "Demo",
+    "apply": "Aplicar"
+  },
+  "hero": {
+    "title": "Faça vídeos sobre o RabClip. Ganhe {percent}% por {months} meses.",
+    "body": "Posta Shorts, Reels ou TikToks sobre cortes, podcasts ou ferramentas para criadores? Pegue seu próprio código. Seu público economiza 20%, você ganha {percent}% do que ele paga nos primeiros {months} meses e recebe o RabClip Pro de graça enquanto estiver no programa.",
+    "apply": "Aplicar agora",
+    "noMinimum": "Sem mínimo de seguidores."
+  },
+  "video": {
+    "name": "Como funciona o programa de criadores do RabClip",
+    "description": "Aplique, escolha seu código e sua audiência ganha 20% de desconto nos primeiros 3 meses. Criadores aprovados ganham o RabClip Pro de graça.",
+    "aria": "Explicação do programa de criadores: aplique, escolha seu código e sua audiência ganha 20% de desconto nos primeiros 3 meses"
+  },
+  "offer": {
+    "heading": "O que todo mundo ganha",
+    "earnTitle": "Você ganha {percent}% por {months} meses",
+    "earnDetail": "De cada pagamento de quem assina com seu código, nos primeiros {months} meses. São cerca de ${pro} por assinante Pro e ${creator} por assinante Creator. Para criadores nos EUA, Reino Unido, Canadá, Suíça e Europa.",
+    "youTitle": "Você recebe o RabClip Pro, de graça",
+    "youDetail": "O Pro normalmente custa ${price}/mês e inclui {limit} horas de vídeo por mês. Criadores aprovados o recebem de graça enquanto estiverem no programa.",
+    "youDetailNoLimit": "O Pro normalmente custa ${price}/mês. Criadores aprovados recebem de graça enquanto estiverem no programa.",
+    "audienceTitle": "Sua audiência ganha 20% de desconto",
+    "audienceDetail": "Nos primeiros 3 meses, em qualquer plano. Funciona pelo seu link ou digitando o código no checkout."
+  },
+  "how": {
+    "heading": "Como funciona"
+  },
+  "steps": {
+    "apply": {
+      "title": "Aplique",
+      "detail": "Conte onde você publica e escolha seu código, como MAYA. Leva dois minutos."
+    },
+    "review": {
+      "title": "Nós analisamos",
+      "detail": "Cada solicitação é analisada manualmente. Você recebe um e-mail de qualquer forma."
+    },
+    "share": {
+      "title": "Compartilhe",
+      "detail": "Coloque seu link na bio ou fale seu código nos vídeos. Cada pagamento do seu público rende {percent}% para você por {months} meses."
+    },
+    "paid": {
+      "title": "Receba",
+      "detail": "Conecte o Stripe uma vez. A comissão cai na sua conta bancária todo mês, {days} dias depois de cada pagamento."
+    }
+  },
+  "rules": {
+    "heading": "As regras",
+    "sponsored": "Marque posts patrocinados, por exemplo com #ad.",
+    "ads": "Não anuncie o nome RabClip nem publique seu código em sites de cupom ou de oferta.",
+    "ownCode": "Não use o seu próprio código.",
+    "incentive": "Não pague nem recompense ninguém para se cadastrar com seu código.",
+    "end": "Podemos encerrar o programa ou remover um criador a qualquer momento."
+  },
+  "faq": {
+    "heading": "Perguntas",
+    "earn": {
+      "question": "Quanto eu ganho?",
+      "answer": "{percent}% do que cada cliente que usou seu link ou código paga na web, nos primeiros {months} meses, sem impostos. Um assinante Pro rende cerca de ${pro} nesse período e um Creator cerca de ${creator}. Planos anuais contam uma vez. Pagamentos reembolsados ou contestados não geram comissão."
+    },
+    "payout": {
+      "question": "Como eu recebo?",
+      "answer": "Pelo Stripe, direto na sua conta bancária. Você configura uma vez na sua página de criador: o Stripe pede nome, endereço, data de nascimento e dados bancários. A comissão fica disponível {days} dias depois de cada pagamento e é paga todo mês quando você tem ${minimum} ou mais. Os pagamentos estão disponíveis nos EUA, Reino Unido, Canadá, Suíça e Europa."
+    },
+    "where": {
+      "question": "Posso ganhar comissão onde eu moro?",
+      "answer": "A comissão é paga a criadores que moram nos EUA, Reino Unido, Canadá, Suíça e Europa, porque é para lá que o Stripe consegue pagar. Criadores de qualquer outro lugar também podem participar: você recebe o RabClip Pro de graça e um código que dá 20% de desconto ao seu público."
+    },
+    "iphone": {
+      "question": "Assinaturas no iPhone contam?",
+      "answer": "Ainda não. Seu público ainda ganha o desconto no iPhone com seu código, mas a comissão vale para assinaturas compradas na web."
+    },
+    "followers": {
+      "question": "Existe um mínimo de seguidores?",
+      "answer": "Não. Olhamos o que você publica, não só quantas pessoas te seguem. Criadores pequenos que já fazem vídeos sobre o RabClip combinam muito bem."
+    },
+    "audience": {
+      "question": "O que minha audiência ganha?",
+      "answer": "Quem se cadastrar pelo seu link ou inserir seu código no checkout ganha 20% de desconto nos primeiros 3 meses. Na web funciona em qualquer plano. No iPhone vale para o Pro: a pessoa toca em “Tem um código de criador?” no app ou abre o seu link de iPhone."
+    },
+    "code": {
+      "question": "Posso escolher meu próprio código?",
+      "answer": "Sim. Os códigos têm de 3 a 20 letras, números ou hifens, e cada um só pode pertencer a um criador. O formulário avisa na hora se o seu está disponível."
+    },
+    "declined": {
+      "question": "O que acontece se minha solicitação for recusada?",
+      "answer": "Você recebe um e-mail, com uma nota nossa quando houver algo específico. Você pode aplicar de novo depois de 30 dias."
+    },
+    "account": {
+      "question": "Preciso de uma conta do RabClip?",
+      "answer": "Sim. O programa está ligado à sua conta, então você cria uma grátis (ou entra) antes de aplicar."
+    }
+  },
+  "cta": {
+    "title": "Já publica sobre o RabClip?",
+    "body": "Aplique com um link do seu perfil e escolha seu código. Se você já fez um vídeo sobre o RabClip, inclua."
+  }
+}

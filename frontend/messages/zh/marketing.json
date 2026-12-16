@@ -1,0 +1,691 @@
+{
+  "metadata": {
+    "title": "RabClip – 把长视频快速剪成带字幕的竖屏短视频",
+    "description": "粘贴 YouTube、Twitch 或 Kick 链接，或直接上传视频。RabClip 自动识别精彩片段，按说话人裁成 9:16 竖屏，加上逐词字幕，全程无水印。首个短片免费体验。",
+    "openGraphDescription": "把 YouTube 长视频、Twitch/Kick 直播回放和本地录像剪成带逐词字幕的 9:16 竖屏短片，全程无水印。首个短片免费，也可通过 Docker 自托管。",
+    "twitterDescription": "把长视频剪成带字幕的 9:16 Shorts 和 TikTok 短片，无水印。首个短片免费，支持 Docker 自托管。",
+    "keywords": {
+      "clipper": "AI 视频剪辑工具",
+      "openSource": "开源视频剪辑工具",
+      "shorts": "YouTube Shorts 剪辑工具",
+      "longToShorts": "长视频转短视频",
+      "maker": "AI 短片制作"
+    },
+    "structured": {
+      "software": "一款开源 AI 视频剪辑工具，用于找出高光、制作竖屏裁切、添加逐词同步字幕并导出短视频。",
+      "featureDiscovery": "AI 辅助的片段发现与传播潜力评分",
+      "featureCrop": "人脸感知的 9:16 竖屏裁切",
+      "featureCaptions": "逐词同步的动画字幕",
+      "featureExports": "导出到 YouTube Shorts、TikTok 和 Instagram Reels",
+      "featureSelfHost": "非商业用途和个人创作者可免费自托管",
+      "offerCategory": "提供供非商业用途和个人创作者自托管的源代码",
+      "ios": "RabClip iOS 应用：在 iPhone 上把长视频剪成带字幕的竖屏短片。",
+      "website": "面向短视频内容的开源 AI 视频剪辑。"
+    }
+  },
+  "community": {
+    "eyebrow": "RabClip Discord",
+    "title": "RabClip 创作者交流社区",
+    "body": "发条短片听听真实反馈，看看其他创作者怎么配字幕和开头，或直接告诉开发团队你最想要什么功能。",
+    "join": "加入 Discord",
+    "activities": {
+      "showcase": "发条短片，收获真实剪辑反馈",
+      "tips": "交流字幕样式和剪辑工作流",
+      "ideas": "直接向团队提交功能需求"
+    }
+  },
+  "footer": {
+    "tagline": "把长视频和直播回放变成可直接发布的竖屏短片。可使用托管版，也可用 Docker 自托管。",
+    "licenseNotice": "个人创作者可以免费自托管并变现。公司、代理机构和付费托管须获得<license>书面许可</license>。",
+    "github": "GitHub",
+    "ios": "iOS 应用",
+    "discord": "Discord 社区",
+    "columns": {
+      "guides": "指南",
+      "compare": "对比",
+      "product": "产品"
+    },
+    "columnLinks": "{heading}链接",
+    "operator": "RabClip 由 {company} 运营。"
+  },
+  "creator": {
+    "codeLead": "优惠码",
+    "codeTail": "已生效：前 3 个月享 8 折。",
+    "start": "开始剪辑",
+    "dismiss": "关闭"
+  },
+  "sale": {
+    "pill": "黑色星期五：Pro 和 Creator 享 {percent}% 折扣，截至 {date}",
+    "badge": "立减 {percent}%",
+    "noteYearly": "首年优惠 {percent}%，之后 ${price}/年",
+    "headline": "Pro 和 Creator 享 {percent}% 折扣",
+    "note": "黑色星期五，截至 {date}。查看价格",
+    "dismiss": "关闭",
+    "badgeYearly": "年付立减 {percent}%",
+    "noteMonthly": "前 {months} 个月优惠 {percent}%，之后 ${price}/月"
+  },
+  "related": {
+    "continueExploring": "继续探索",
+    "keepReading": "继续阅读",
+    "relatedGuides": "相关 RabClip 指南",
+    "read": "阅读"
+  },
+  "links": {
+    "blog_tiktok_publishing_is_live": {
+      "eyebrow": "Product update",
+      "title": "TikTok publishing is now live in RabClip",
+      "label": "TikTok publishing",
+      "description": "Connect TikTok, publish to TikTok and YouTube together on the web, and schedule ahead on Creator."
+    },
+    "demo": {
+      "label": "演示",
+      "eyebrow": "演示",
+      "title": "看看 RabClip 从一条长视频里剪出的真实短片",
+      "description": "先看成品，再跳回原视频里的每一个瞬间。"
+    },
+    "ai_video_clipper": {
+      "label": "AI 视频剪辑",
+      "eyebrow": "AI 视频剪辑",
+      "title": "面向 Shorts、Reels 和 TikTok 的 AI 视频剪辑工具",
+      "description": "RabClip 如何找出片段、给候选打分、重新构图人脸并加上字幕。"
+    },
+    "youtube_shorts_clipper": {
+      "label": "YouTube Shorts 剪辑",
+      "eyebrow": "YouTube 转 Shorts",
+      "title": "把长 YouTube 视频改成 Shorts",
+      "description": "一套挑选、加字幕、重新构图和复查短片的实用流程。"
+    },
+    "open_source_video_clipper": {
+      "label": "开源剪辑工具",
+      "eyebrow": "开源",
+      "title": "你可以自己掌控的开源视频剪辑工具",
+      "description": "自托管会怎样改变控制权、模型服务商和基础设施。"
+    },
+    "blog_self_host_rabclip_docker": {
+      "label": "自托管指南",
+      "eyebrow": "自托管指南",
+      "title": "用 Docker Compose 自托管 RabClip",
+      "description": "环境要求、环境变量、首次启动、完全本地的安装方式，以及上线前检查。"
+    },
+    "blog_rabclip_vs_opusclip_klap_vizard": {
+      "eyebrow": "Comparison",
+      "title": "RabClip vs OpusClip vs Klap vs Vizard",
+      "label": "RabClip vs OpusClip, Klap, Vizard",
+      "description": "Free plans, price per hour or clip, exports and publishing across four AI clippers."
+    },
+    "blog_free_opusclip_alternatives": {
+      "eyebrow": "Comparison",
+      "title": "Best free OpusClip alternatives",
+      "label": "Free OpusClip alternatives",
+      "description": "What the free tiers of hosted clippers include, and open-source tools with no watermark."
+    },
+    "blog_rabclip_vs_opusclip": {
+      "label": "RabClip vs OpusClip",
+      "eyebrow": "对比",
+      "title": "RabClip vs OpusClip：有出处的对比",
+      "description": "定价方式、部署、水印和工作流，每条说法都链到出处。"
+    },
+    "blog_best_free_opusclip_alternative": {
+      "label": "自托管的 OpusClip 替代",
+      "eyebrow": "对比",
+      "title": "最好的免费自托管 OpusClip 替代方案",
+      "description": "什么时候自托管的开源剪辑工具比按额度计费的工具更合适。"
+    },
+    "blog_rabclip_vs_supo_live": {
+      "label": "RabClip vs supo.live",
+      "eyebrow": "对比",
+      "title": "RabClip vs supo.live：开源掌控",
+      "description": "在选定视频工具之前，比较自托管、AI 剪辑和编辑流程。"
+    },
+    "sign_up": {
+      "label": "开始剪辑"
+    },
+    "pricing": {
+      "label": "价格"
+    },
+    "affiliate": {
+      "label": "联盟计划"
+    },
+    "status": {
+      "label": "服务状态"
+    },
+    "privacy": {
+      "label": "隐私"
+    },
+    "terms": {
+      "label": "条款"
+    },
+    "blog": {
+      "label": "全部文章"
+    },
+    "changelog": {
+      "label": "更新日志"
+    },
+    "blog_podcast_to_shorts": {
+      "eyebrow": "Podcast clips",
+      "title": "Turn a video podcast into Shorts and Reels",
+      "label": "Podcast to Shorts",
+      "description": "Choose complete ideas, correct captions, and follow real clips back to the source."
+    },
+    "blog_find_best_moments_in_video": {
+      "eyebrow": "Highlight selection",
+      "title": "Find the best moments in a long video",
+      "label": "Find video highlights",
+      "description": "Use a practical checklist for hooks, context, payoff, and clean boundaries."
+    },
+    "blog_twitch_vod_to_shorts": {
+      "eyebrow": "Stream clips",
+      "title": "Turn Twitch VODs into TikTok clips and Shorts",
+      "label": "Twitch VOD to Shorts",
+      "description": "Review spoken highlights, preserve gameplay context, and export vertical clips."
+    },
+    "blog_how_to_make_money_clipping": {
+      "eyebrow": "剪辑变现指南",
+      "title": "如何通过视频剪辑赚钱",
+      "label": "视频剪辑赚钱",
+      "description": "详解 Whop Content Rewards 按播放分成、客户包月合作与平台原创规则，附互动收益计算器。"
+    },
+    "blog_how_to_clip_gta_6": {
+      "eyebrow": "GTA 6 剪辑",
+      "title": "如何剪辑 GTA 6",
+      "label": "剪辑 GTA 6",
+      "description": "剪辑活动的实际收益、Rockstar 的规则，以及从直播回放到竖屏短片的完整流程。"
+    },
+    "blog_repurpose_webinar_clips": {
+      "eyebrow": "Webinar repurposing",
+      "title": "Repurpose a webinar into social media clips",
+      "label": "Webinar clips",
+      "description": "Turn audience questions and useful answers into clips with readable slides and captions."
+    },
+    "blog_word_by_word_video_captions": {
+      "eyebrow": "Caption editing",
+      "title": "Add readable word-by-word captions to clips",
+      "label": "Word-by-word captions",
+      "description": "Correct the transcript, choose a style, and keep subtitles clear of platform controls."
+    },
+    "blog_schedule_week_of_youtube_shorts": {
+      "eyebrow": "Publishing workflow",
+      "title": "Create and schedule a week of YouTube Shorts",
+      "label": "Schedule YouTube Shorts",
+      "description": "Build a distinct batch, review each clip, and verify scheduled publication."
+    },
+    "blog_open_source_video_clippers": {
+      "eyebrow": "Open-source comparison",
+      "title": "Compare RabClip, Clips AI, and Auto-Editor",
+      "label": "Open-source video clippers",
+      "description": "Choose an app, Python library, or command-line tool for the editing job you need."
+    },
+    "faq": {
+      "label": "常见问题"
+    },
+    "examples": {
+      "label": "示例片段"
+    }
+  },
+  "nav": {
+    "howItWorks": "使用方法",
+    "features": "功能",
+    "editor": "编辑器",
+    "pricing": "价格",
+    "openSource": "开源",
+    "blog": "博客",
+    "changelog": "更新日志",
+    "affiliate": "联盟计划",
+    "signIn": "登录",
+    "getStarted": "免费试用",
+    "openHosted": "试用托管版",
+    "toggleMenu": "打开或关闭菜单",
+    "publishing": "发布",
+    "faq": "常见问题",
+    "examples": "示例"
+  },
+  "hero": {
+    "badge": "首个短片免费，无需绑卡 · 绝无水印 · 支持 iPhone",
+    "titleLine1": "把长视频直接变成",
+    "titleLine2": "可发布的竖屏短片。",
+    "body": "粘贴 YouTube、Twitch 或 Kick 链接，或上传本地视频。RabClip 自动挑出精彩片段、按说话人裁成 9:16、加上逐词字幕，并可直接发布或定时到 YouTube Shorts 和 TikTok。",
+    "startClipping": "免费生成你的第一条短片",
+    "useHosted": "试用托管版",
+    "viewSource": "在 GitHub 自托管",
+    "appStoreAria": "在 App Store 下载 RabClip",
+    "appStoreAlt": "在 App Store 下载",
+    "productHuntAlt": "RabClip - 把长视频剪成带字幕的竖屏短片 | Product Hunt",
+    "sources": {
+      "upload": "本地文件上传",
+      "label": "支持来源"
+    },
+    "publishTo": "发布到",
+    "stage": {
+      "howMade": "看看这些短片怎么生成的",
+      "pause": "暂停片段",
+      "play": "播放片段",
+      "unmute": "打开声音",
+      "mute": "静音",
+      "youtubeShorts": "YouTube Shorts",
+      "scheduled": "已排期",
+      "steps": {
+        "source": "粘贴链接或上传视频",
+        "clip": "获得带字幕的 9:16 短片",
+        "post": "立即发布或定时排期"
+      },
+      "longForm": "原始视频",
+      "captions": "逐词同步字幕",
+      "queued": "{count, plural, other {已排队 # 个片段}}"
+    }
+  },
+  "steps": {
+    "eyebrow": "使用方法",
+    "title": "粘贴链接之后会发生什么",
+    "items": {
+      "drop": {
+        "title": "粘贴链接或上传文件",
+        "description": "支持 YouTube 视频、Twitch/Kick 直播回放，或直接上传最长 3 小时的本地录像。"
+      },
+      "gold": {
+        "title": "自动切片并逐条打分",
+        "description": "逐词转写音频，按完整句子精准起止，自动追踪说话人裁成 9:16，并给出 100 分制评分。"
+      },
+      "export": {
+        "title": "微调、导出或定时发布",
+        "description": "在内置浏览器编辑器里改字幕或修剪，下载无水印 MP4，或直接定时发布到 YouTube Shorts 和 TikTok。"
+      }
+    }
+  },
+  "film": {
+    "play": "播放演示",
+    "pause": "暂停演示",
+    "channel": "你的频道",
+    "caption": "坚持胜过一切。每周一固定更新，让这档播客的听众增长了 10 倍。",
+    "hashtags": "播客, 创作者, 增长",
+    "progress": {
+      "downloading": "正在下载视频…",
+      "transcribing": "正在转写音频…",
+      "finding": "正在寻找最佳片段…",
+      "rendering": "正在渲染第 {current}/{total} 个片段…"
+    }
+  },
+  "features": {
+    "title": "剪短片最费时间的活，都替你做好",
+    "body": "找片段、跟人像、对字幕、导成片一步到位，把时间花在挑好内容上，而不是反复拉时间线。",
+    "eyebrow": "核心能力",
+    "captionSample": "字幕精准卡在每一个词上",
+    "ownFonts": "+ 上传自定义字体",
+    "scores": {
+      "hook": "开场吸引力",
+      "engagement": "互动性",
+      "value": "价值",
+      "shareability": "分享性"
+    },
+    "presets": {
+      "shorts": "YouTube Shorts",
+      "tiktok": "TikTok",
+      "reels": "Instagram Reels",
+      "broll": "可选 Pexels 素材 B-roll"
+    },
+    "items": {
+      "reframe": {
+        "title": "说话人追踪 9:16 构图",
+        "description": "跨镜头自动跟紧发言人，双人连麦自动上下分屏，遇到 PPT 或图表时保留完整画面不乱裁。"
+      },
+      "captions": {
+        "title": "逐词高亮字幕",
+        "description": "自动识别 99+ 种语言并逐词高亮同步，遇到原片自带字幕时自动避让或替换，不会叠出两层字。"
+      },
+      "virality": {
+        "title": "按开头和干货度排序",
+        "description": "每条短片都从开头钩子、互动感、信息量和传播度综合打分，最值得发的自动排在最前面。"
+      },
+      "hooks": {
+        "title": "开场钩子标题",
+        "description": "在短片开头几秒自动加上简短标题抓眼球，智能避开人物面部和游戏界面元素。"
+      },
+      "templates": {
+        "title": "可复用的字幕模板",
+        "description": "可直接套用内置样式，也能上传自己的 .ttf 或 .otf 字体，让每条短片统一频道风格。"
+      },
+      "export": {
+        "title": "全平台规格，零水印导出",
+        "description": "一键导出适配 Shorts、TikTok 和 Reels 的 9:16 MP4，可选 Pexels B-roll，绝不加任何 RabClip 水印。"
+      }
+    }
+  },
+  "dynamicEdits": {
+    "eyebrow": "动态剪辑",
+    "title": "从干净播客切片到高节奏网感成片",
+    "body": "按频道风格选强度：关闭、轻微、鲜明或拉满。RabClip 会自动匹配推镜头、动效字幕、音效和配乐。播放时可以直接在下方切换对比。",
+    "switcherLabel": "剪辑强度",
+    "intensity": {
+      "off": {
+        "label": "关闭",
+        "description": "只保留干净剪辑和你的字幕模板，不加推镜头、音效或配乐。"
+      },
+      "subtle": {
+        "label": "轻微",
+        "description": "偏播客切片质感，偶尔轻柔重构图，搭配轻缓背景音乐。"
+      },
+      "bold": {
+        "label": "强烈",
+        "description": "Hormozi 风格推镜头、带关键词底框的逐词字幕，以及适度转场音效。"
+      },
+      "max": {
+        "label": "极致",
+        "description": "MrBeast 风格重字幕、高频推镜头、切点闪白、音效和完整氛围配乐。"
+      }
+    },
+    "player": {
+      "label": "{intensity}强度的片段",
+      "play": "播放",
+      "pause": "暂停",
+      "mute": "静音",
+      "unmute": "打开声音",
+      "tapForSound": "点击开启声音"
+    },
+    "broll": {
+      "title": "拉满强度 + 画面 B-roll",
+      "caption": "原片中的空镜与插画会铺满整个 9:16 竖屏，不再缩成一条横框，字幕、音效和配乐干净叠在上方。"
+    },
+    "points": {
+      "captions": {
+        "title": "更有表现力的动态字幕",
+        "description": "关键词加底框、自动弹出表情符号，或把开场大字放在人物身后。脏话自动消音并显示为 f***。"
+      },
+      "motion": {
+        "title": "重点台词精准推近",
+        "description": "自动识别台词中的重音和金句，在关键表达上推近、切特写或加闪白强调。"
+      },
+      "sound": {
+        "title": "卡点音效与情绪配乐",
+        "description": "切点配重音与转场声效，再按片段情绪匹配背景音乐，干净避让人声。"
+      },
+      "studio": {
+        "title": "出片后仍可随时改",
+        "description": "已生成的短片不用重来就能切换剪辑强度，也能进编辑器单独微调某个缩放、字幕或音量。"
+      }
+    },
+    "source": "以上两条演示短片均由 RabClip 从 <link>{title}</link> 生成。"
+  },
+  "editor": {
+    "eyebrow": "内置工作室",
+    "title": "不用切别的软件，直接在浏览器改完",
+    "body": "大多数 AI 切片工具给你的半成品还得拖进剪映或 Premiere 重改。RabClip 每条短片都能在浏览器工作室里直接修字、调裁切、改构图，几秒钟重新导出。",
+    "tryIt": "上面是可交互预览。点点标签页、切换画面比例，或拖动滑块试试。",
+    "points": {
+      "timeline": {
+        "title": "时间线精准剪辑与拆分",
+        "description": "对着缩略图和音频波形裁切、在播放头拆分、重排或删掉多余段落，每一步都可随时撤销。"
+      },
+      "transcript": {
+        "title": "直接改转写文本里的错别字",
+        "description": "修正听错的人名或词句，不破坏逐词时间轴，字幕依旧紧贴人声。"
+      },
+      "captions": {
+        "title": "字幕细节全可调",
+        "description": "自由调整字体、颜色、字号、屏幕位置和当前词高亮，并存成模板复用给后续短片。"
+      },
+      "framing": {
+        "title": "手动拖拽构图、缩放与比例",
+        "description": "拖动画面重新居中主体、放大镜头，或在 9:16 竖屏、1:1 方形和 16:9 原比例间切换。"
+      },
+      "audio": {
+        "title": "音量与画面调色",
+        "description": "调节音量或静音，微调亮度、对比度、饱和度、模糊和色相，同时字幕始终保持锐利。"
+      },
+      "combine": {
+        "title": "多条短片拼接合并",
+        "description": "选两条或更多短片合成一条新成片，原本的短片完全保留不受影响。"
+      },
+      "drafts": {
+        "title": "自动保存与完整撤销",
+        "description": "修改自动保存，支持撤销、重做和快捷键，原始生成的短片永远不会被覆盖。"
+      },
+      "export": {
+        "title": "单条或批量导出",
+        "description": "可在浏览器本地或云端后台渲染，按 Shorts、TikTok 和 Reels 规格单条或整批导出。"
+      }
+    }
+  },
+  "live": {
+    "eyebrow": "直播剪辑",
+    "title": "直播还没结束，片段已经剪好。",
+    "body": "直播中途粘贴你的频道链接。RabClip 会从已播出的内容里找出最精彩的时刻，下播之前片段就已准备好。",
+    "points": {
+      "newest": "剪辑直播最新的一段：最近 15 分钟到 2 小时，或从开播到现在",
+      "follow": "打开“持续剪辑”，直播结束前每 30 分钟送来一批新片段",
+      "platforms": "支持 YouTube、Twitch 和 Kick 直播",
+      "plan": "{plan} 套餐包含此功能，只计算你剪辑的分钟数"
+    },
+    "stage": {
+      "live": "直播",
+      "finding": "正在寻找精彩时刻",
+      "found": "发现片段",
+      "clipsSoFar": "已剪片段",
+      "pause": "暂停直播剪辑动画",
+      "play": "播放直播剪辑动画"
+    }
+  },
+  "publish": {
+    "eyebrow": "发布与排期",
+    "title": "坐下来一次排完一整周的短片",
+    "body": "绑定一次 YouTube 频道和 TikTok 账号即可。检查 AI 写好的标题和文案，把短片放进日历排期，就算合上电脑也会按点自动发布。",
+    "platforms": {
+      "youtube": "YouTube Shorts",
+      "tiktok": "TikTok",
+      "instagram": "Instagram Reels",
+      "tiktokShort": "TikTok",
+      "instagramShort": "Instagram",
+      "live": "已上线",
+      "soon": "即将推出"
+    },
+    "points": {
+      "schedule": {
+        "title": "立即发布或排满日历",
+        "description": "Pro 套餐支持立即发布；Creator 套餐可提前排好多天内容，并随时在日历上拖拽改期。"
+      },
+      "drafts": {
+        "title": "标题和文案先替你写好",
+        "description": "根据字幕内容自动生成标题、正文和标签，让你在现成草稿上微调，不用对着空白框发呆。"
+      },
+      "learn": {
+        "title": "根据真实播放量越剪越准",
+        "description": "频道播放数据会同步回 RabClip，帮你识别观众真正爱看的开头和话题。"
+      }
+    },
+    "plan": "Pro 套餐支持直接发布到 YouTube Shorts 和 TikTok；定时发布与日历包含在 Creator 和 Team 套餐中。",
+    "calendar": {
+      "week": "本周",
+      "published": "已发布",
+      "scheduled": "已排期",
+      "soon": "即将推出"
+    }
+  },
+  "pricing": {
+    "title": "按原视频时长计费，不按短片条数收钱",
+    "body": "用自己的视频免费生成第一条短片，无需绑卡。托管套餐 ${price}/月起，绝无水印；也可 $0 自托管。",
+    "popular": "最受欢迎",
+    "period": {
+      "forever": "永久",
+      "month": "/月",
+      "year": "/年"
+    },
+    "generationsPerMonth": "每月 {count} 次生成",
+    "selfHost": {
+      "description": "用 Docker 在自己的电脑或服务器上运行 RabClip。个人使用与独立创作者免费。",
+      "features": {
+        "crop": "人脸居中裁切",
+        "subtitles": "逐词同步字幕",
+        "virality": "传播潜力评分",
+        "exports": "全部导出预设",
+        "source": "完整源代码访问"
+      },
+      "cta": "在 GitHub 上查看",
+      "setup": "需要 Docker 和自有硬件。处理在本地运行，无需 API 密钥或付费服务。"
+    },
+    "pro": {
+      "description": "适合每周更新视频、播客切片和稳定发短片的创作者。",
+      "cta": "开始使用 Pro"
+    },
+    "scale": {
+      "description": "适合日更创作者，包含 1080p、定时发布和 AI 助手。",
+      "cta": "开始使用 Creator"
+    },
+    "hosted": {
+      "tracking": "人脸跟踪、字幕和传播潜力评分",
+      "broll": "B-roll 叠加",
+      "templates": "字幕模板",
+      "exports": "平台导出预设",
+      "youtube3h": "最长 3 小时的 YouTube 视频",
+      "priority": "优先处理",
+      "earlyAccess": "抢先体验新功能"
+    },
+    "clipsNote": "1 小时原视频只算 1 小时月度额度，不管切出 4 条还是 15 条短片，且绝不加水印。",
+    "selfHostNote": "想在自己的服务器或电脑上运行？",
+    "selfHostGuide": "查看 Docker 自托管指南",
+    "billedYearly": "${price}/月，按年计费",
+    "usageExample": {
+      "videos": "每月约 {count} 条半小时原视频，每条都能切出多条短片。"
+    },
+    "publishPlatforms": "发布片段到 YouTube Shorts 和 TikTok",
+    "schedulingPlatforms": "定时发布片段到 YouTube Shorts 和 TikTok",
+    "schedulingSoon": "定时发布到 Instagram",
+    "team": {
+      "badge": "团队与机构",
+      "description": "面向切片机构、播客矩阵以及和剪辑师协作的创作者团队。",
+      "seatAddon": "含 {seats} 个席位 · 额外席位 +${price}（+{hours} 小时）",
+      "seatsLabel": "{count} 个席位",
+      "decreaseSeats": "减少席位",
+      "increaseSeats": "增加席位",
+      "cta": "开通 Team 套餐",
+      "features": {
+        "pooledHours": "每月 {hours} 小时共享视频时长",
+        "seats": "{seats} 个席位及共享切片库",
+        "quality": "Full HD {resolution} 切片 · 单个视频最长 {hours} 小时",
+        "sharedWorkspace": "社交定时发布与每月 {aiEdits} 次共享 AI 编辑",
+        "roles": "所有者、管理员与成员权限 + 更高并发处理",
+        "aiEdits": "每月 {aiEdits} 次共享 AI 编辑"
+      }
+    },
+    "limits": {
+      "monthly": "每月视频时长",
+      "perVideo": "单个视频最长"
+    }
+  },
+  "faq": {
+    "eyebrow": "常见问题",
+    "title": "大家开始前最常问的事",
+    "body": "关于计费、切片逻辑、水印、语言和自托管的直白解答。",
+    "items": {
+      "sources": {
+        "question": "支持剪辑哪些视频？",
+        "answer": "支持粘贴 YouTube 链接、Twitch 或 Kick 直播回放与片段，或直接上传本地视频（Pro 单文件最高 60 GB，Creator 和 Team 最高 90 GB）。Creator 和 Team 方案还能在直播进行中直接剪辑。播客、访谈、直播、Vlog、游戏录屏和线上分享都适用。"
+      },
+      "selection": {
+        "question": "RabClip 怎么决定从哪里切？",
+        "answer": "先逐词转写音频，再找出按完整句子起止、能独立看懂的故事和观点，并从开头、互动、价值和传播度给出 100 分制评分。生成后你仍可在编辑器里微调、拆分或合并。"
+      },
+      "minutes": {
+        "question": "月度时长怎么算？会按短片数量收费吗？",
+        "answer": "不会。套餐只按原视频分钟数计费，不限生成条数。Pro 每月含 {proHours} 小时，Creator 含 {creatorHours} 小时（年付套餐同样每月重置）。一条 30 分钟视频，无论切出 3 条还是 15 条，都只算 30 分钟。单条视频最长支持 Pro {proMinutes} 分钟、Creator {creatorMinutes} 分钟。"
+      },
+      "publishing": {
+        "question": "能直接发布到 YouTube、TikTok 和 Instagram 吗？",
+        "answer": "Pro 已支持直接发布到 YouTube Shorts 和 TikTok，Creator 和 Team 支持日历定时发布。Instagram Reels 直发即将上线，目前可先用 Reels 预设导出后自行上传。"
+      },
+      "watermark": {
+        "question": "导出的短片会有 RabClip 水印吗？",
+        "answer": "绝不会。不管是免费体验的第一条短片、Pro/Creator 套餐还是自托管，渲染流程里压根没有加水印这一步。"
+      },
+      "languages": {
+        "question": "支持哪些语言？",
+        "answer": "RabClip 通过你安装的本地 Whisper 模型支持多种口语语言。系统会自动识别语种，短片和字幕会保持与原视频一致。"
+      },
+      "selfHost": {
+        "question": "自托管 RabClip 真的免费吗？",
+        "answer": "非商业用途、分支开发以及个人创作者为自己的变现频道制作短片均可免费自托管。你只需自备硬件；处理在本地运行，无需 API 密钥或付费服务。公司、机构、客户代剪服务和付费托管须事先获得 Shiori LLC 的书面许可。"
+      },
+      "cancel": {
+        "question": "可以先试再付吗？能随时取消吗？",
+        "answer": "可以。每个新账号都能用自己的视频免费生成第一条短片，无需信用卡。订阅后随时可在设置里更换或取消套餐；通过 iPhone 订阅的用户可在 App Store 管理。"
+      }
+    }
+  },
+  "openSource": {
+    "badge": "RabClip 非商业源代码许可",
+    "title": "源码公开，随时自托管",
+    "body": "更喜欢用自己的硬件？克隆仓库，用 Docker Compose 就能在本地跑起来。转写和短片选择都留在你的电脑上，无需 API 密钥或付费服务。个人使用与独立创作者免费。",
+    "commandLabel": "自托管",
+    "comment": "# 无需 API 密钥 —— 本地处理",
+    "facts": {
+      "license": "非商业用途、分支开发以及个人创作者为自己的变现频道制作短片均可免费自托管。公司、代理机构、客户委托工作和付费托管须事先获得 Shiori LLC 的书面许可。",
+      "docker": "一条 docker compose 命令即可启动（内置 API、Worker、前端、Postgres 与 Redis）",
+      "models": "无需服务商密钥；转写和短片选择在本地运行"
+    },
+    "ready": "RabClip 已在 localhost:3107 运行"
+  },
+  "guides": {
+    "eyebrow": "指南与对比",
+    "title": "播客、直播切片与自托管实战指南",
+    "body": "直奔主题的实用文章：如何高效剪辑长视频、用 Docker 自托管，以及 RabClip 与同类工具的真实对比。",
+    "read": "阅读指南"
+  },
+  "cta": {
+    "title": "拿你上一条视频试试，第一条短片免费。",
+    "body": "粘贴 YouTube、Twitch 或 Kick 链接，或直接上传文件。第一条短片无需绑卡、全程无水印；个人和独立创作者也可免费自托管。"
+  },
+  "faqPage": {
+    "title": "语言、字幕与剪辑",
+    "metaTitle": "常见问题：支持的语言与视频处理",
+    "intro": "查找视频使用的语言，了解转录、字幕以及 RabClip 如何处理视频。",
+    "topics": "常见问题主题",
+    "sections": {
+      "languages": "支持的语言",
+      "processing": "字幕与处理",
+      "general": "入门与套餐"
+    },
+    "languageBadge": "支持 99 种以上口语语言",
+    "languageIntro": "RabClip 使用本地语音检测和字幕来查找片段，并保持原始语言。语言覆盖范围取决于你机器上安装的 Whisper 模型。",
+    "searchLabel": "查找你的语言",
+    "searchPlaceholder": "使用你的语言或英语搜索…",
+    "resultCount": "显示 {count} / {total} 种语言及变体",
+    "listLabel": "支持的口语语言及地区变体",
+    "noResults": "列表中没有匹配的语言。请尝试使用英文名称搜索。如果仍未找到，则该语言未被列为托管转录支持的语言。",
+    "sourceNote": "这是 Universal-2 公布的语言列表，包含地区变体。转录准确度和说话人检测效果因语言和录音而异。",
+    "sourceLink": "阅读自托管指南",
+    "mandarin": "中文（普通话）",
+    "viewAll": "查看所有常见问题",
+    "viewLanguages": "查看全部支持的语言",
+    "items": {
+      "detection": {
+        "question": "上传前需要选择语言吗？",
+        "answer": "不需要。托管应用会自动检测每个视频的口语语言。更改界面语言不会改变转录语言。清晰的人声和较少的背景噪音有助于准确检测。"
+      },
+      "translation": {
+        "question": "RabClip 可以翻译或配音吗？",
+        "answer": "RabClip 使用视频中说话的语言生成转录和字幕。自动字幕翻译和配音目前不属于剪辑流程。导出前，你可以在编辑器中修正字幕文字。"
+      },
+      "mixed": {
+        "question": "如果视频在多种语言之间切换怎么办？",
+        "answer": "托管流程会检测主要口语语言。视频中的说话人切换语言时，无法保证字幕准确。为获得更可靠的结果，建议使用以一种语言为主的录音，并在发布前检查字幕。"
+      },
+      "accuracy": {
+        "question": "所有支持的语言都同样准确吗？",
+        "answer": "不是。转录质量会受到语言、口音、背景噪音和多人同时说话的影响。支持某种语言并不保证字幕或说话人检测完全准确。请检查片段，尤其留意人名、专业术语、方言和使用人数较少的语言。"
+      },
+      "interface": {
+        "question": "视频支持的语言与界面语言相同吗？",
+        "answer": "两者独立。界面支持英语、西班牙语、葡萄牙语、德语、中文和印尼语。不论选择哪种界面语言，视频都可以使用上方列表中的任一口语语言。"
+      },
+      "fonts": {
+        "question": "为什么部分字幕字符显示异常或使用其他字体？",
+        "answer": "某种语言可能支持转录，但你选择的字幕字体未必包含其字符。请查看字体选择器中每种字体旁的语言信息，并选择覆盖相应文字系统的字体。导出前请检查渲染后的片段。"
+      },
+      "cleanup": {
+        "question": "所有语言都支持去除语气词吗？",
+        "answer": "清理功能为英语、德语和法语提供专用语气词列表，其他语言使用一小份通用犹豫音列表。你可以调整过滤词或关闭语气词去除功能。长停顿移除是单独的设置。"
+      },
+      "providers": {
+        "question": "自托管支持的语言相同吗？",
+        "answer": "语言覆盖范围取决于你安装的本地 Whisper 模型。RabClip 在本地识别口语，短片和字幕保持与原视频一致。视频自带的字幕也会保留原有语言。"
+      }
+    }
+  }
+}

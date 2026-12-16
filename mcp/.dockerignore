@@ -1,0 +1,7 @@
+target
+tests
+*.log
+pyproject.toml
+uv.lock
+.env
+.env.*

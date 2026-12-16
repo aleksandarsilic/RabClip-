@@ -1,0 +1,107 @@
+{
+  "status": {
+    "completed": "Concluído",
+    "processing": "Processando",
+    "queued": "Na fila",
+    "failed": "Falhou",
+    "cancelled": "Cancelado"
+  },
+  "loading": "Carregando",
+  "loadingEllipsis": "Carregando…",
+  "somethingWrong": "Algo deu errado",
+  "tryAgain": "Tentar de novo",
+  "youtube": {
+    "aria": "Status das importações do YouTube",
+    "title": "Importações do YouTube · {label}",
+    "degraded": "Instável",
+    "outage": "Indisponível",
+    "maintenance": "Manutenção",
+    "viewStatus": "Ver página de status"
+  },
+  "card": {
+    "queued": "Na fila",
+    "finding": "Encontrando os melhores momentos…",
+    "needsAttention": "Precisa de atenção",
+    "youtube": "YouTube",
+    "upload": "Envio",
+    "clips": "{count, plural, one {# clipe} other {# clipes}}",
+    "select": "Selecionar {title}",
+    "deselect": "Desmarcar {title}",
+    "workflow": {
+      "series": "Série · {count, plural, one {# parte} other {# partes}}",
+      "topic": "Tema · {count, plural, one {# momento} other {# momentos}}",
+      "recap": "Resumo",
+      "trailer": "Trailer"
+    },
+    "findingByWorkflow": {
+      "series": "Mapeando a história…",
+      "topic": "Encontrando momentos sobre o seu tema…",
+      "recap": "Escolhendo os pontos principais…",
+      "trailer": "Escrevendo o trailer…"
+    }
+  },
+  "title": "Biblioteca",
+  "summary": "{count, plural, one {# geração} other {# gerações}} · passe o cursor para pré-visualizar, selecione para gerenciar em lote",
+  "searchPlaceholder": "Buscar por título",
+  "searchLabel": "Buscar gerações",
+  "new": "Nova",
+  "filterLabel": "Filtrar gerações",
+  "filters": {
+    "all": "Todas",
+    "ready": "Prontas",
+    "active": "Em andamento",
+    "attention": "Precisam de atenção"
+  },
+  "sortLabel": "Ordenar gerações",
+  "sort": {
+    "newest": "Mais recentes",
+    "video": "Por vídeo"
+  },
+  "selectAllGenerations": "Selecionar todas as gerações",
+  "selectedOf": "{selected} de {total} selecionadas",
+  "selectAll": "Selecionar tudo",
+  "selected": "selecionadas",
+  "signInTitle": "É preciso entrar",
+  "signInBody": "Você precisa entrar para ver suas gerações.",
+  "signIn": "Entrar",
+  "loadError": "Falha ao carregar as tarefas",
+  "loadMore": "Carregar mais",
+  "loadingMore": "Carregando…",
+  "showing": "Mostrando {shown} de {total}",
+  "loadMoreError": "Não foi possível carregar mais gerações. Tente novamente.",
+  "refreshError": "A ação em lote terminou, mas a lista não pôde ser atualizada.",
+  "cancel": {
+    "empty": "Não há gerações ativas na seleção para cancelar.",
+    "fallback": "Falha ao cancelar a geração",
+    "success": "{count, plural, one {# geração cancelada.} other {# gerações canceladas.}}",
+    "partial": "{success} canceladas, {failed} falharam. {error}",
+    "action": "Cancelar",
+    "tooltip": "Cancelar {count, plural, one {# geração ativa} other {# gerações ativas}}"
+  },
+  "retry": {
+    "empty": "Nenhuma geração com falha ou cancelada selecionada para tentar novamente.",
+    "fallback": "Não foi possível colocar a nova tentativa na fila",
+    "success": "{count, plural, one {# geração na fila para nova tentativa.} other {# gerações na fila para nova tentativa.}}",
+    "partial": "{success} na fila para nova tentativa, {failed} com falha. {error}",
+    "action": "Tentar geração novamente",
+    "tooltip": "Tentar novamente {count, plural, one {# geração com falha/cancelada} other {# gerações com falha/canceladas}}"
+  },
+  "delete": {
+    "empty": "Selecione pelo menos uma geração para excluir.",
+    "fallback": "Falha ao excluir a geração",
+    "success": "{count, plural, one {# geração excluída.} other {# gerações excluídas.}}",
+    "partial": "{success} excluídas, {failed} falharam. {error}",
+    "action": "Excluir",
+    "tooltip": "Excluir {count, plural, one {# geração} other {# gerações}}",
+    "title": "{count, plural, one {Excluir # geração?} other {Excluir # gerações?}}",
+    "description": "{count, plural, one {Isso remove permanentemente esta geração e todos os clipes associados. Não dá para desfazer.} other {Isso remove permanentemente estas gerações e todos os clipes associados. Não dá para desfazer.}}",
+    "pending": "Excluindo..."
+  },
+  "clearSelection": "Limpar seleção",
+  "cancelDialog": "Cancelar",
+  "emptyTitle": "Nenhuma geração ainda",
+  "emptyBody": "Cole um link do YouTube, da Twitch ou da Kick ou envie um vídeo e seus clipes aparecem aqui.",
+  "create": "Criar nova geração",
+  "noQuery": "Nada corresponde a “{query}”.",
+  "noFilter": "Nada corresponde a este filtro."
+}

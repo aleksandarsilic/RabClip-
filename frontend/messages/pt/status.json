@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Status do serviço",
+    "description": "Status atual do serviço e atualizações de incidentes do RabClip."
+  },
+  "title": "Status do serviço",
+  "intro": "Atualizações do serviço hospedado do RabClip.",
+  "unavailable": "O status do serviço está temporariamente indisponível. Volte mais tarde.",
+  "states": {
+    "operational": "Operacional",
+    "degraded": "Degradado",
+    "outage": "Indisponível",
+    "maintenance": "Manutenção",
+    "unknown": "Desconhecido"
+  },
+  "lastUpdated": "Última atualização:",
+  "timezone": "(Zurique)",
+  "back": "Voltar para o RabClip",
+  "maintenance": {
+    "heading": "Manutenção programada",
+    "scheduled": "Programada",
+    "inProgress": "Em andamento",
+    "bannerLabel": "Manutenção programada",
+    "scheduledFor": "Manutenção programada: {range} (horário de Zurique)",
+    "activeUntil": "Manutenção em andamento até {time} (horário de Zurique)",
+    "viewStatus": "Ver página de status"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Program Kreator RabClip: Dapatkan {percent}% Selama {months} Bulan",
+    "description": "Buat video tentang RabClip dan dapatkan {percent}% dari yang dibayar penontonmu di {months} bulan pertama mereka, langsung ke rekening bankmu lewat Stripe. Penontonmu dapat diskon 20% untuk 3 bulan pertama."
+  },
+  "badge": "Program kreator",
+  "nav": {
+    "label": "Navigasi utama",
+    "demo": "Demo",
+    "apply": "Daftar"
+  },
+  "hero": {
+    "title": "Buat video tentang RabClip. Dapatkan {percent}% selama {months} bulan.",
+    "body": "Posting Shorts, Reels, atau TikTok tentang clipping, podcast, atau tools kreator? Dapatkan kodemu sendiri. Penontonmu hemat 20%, kamu dapat {percent}% dari yang mereka bayar di {months} bulan pertama, dan kamu dapat RabClip Pro gratis selama ada di program.",
+    "apply": "Daftar sekarang",
+    "noMinimum": "Tanpa minimum pengikut."
+  },
+  "video": {
+    "name": "Cara kerja program kreator RabClip",
+    "description": "Daftar, pilih kodemu, dan audiensmu mendapat diskon 20% untuk 3 bulan pertama. Kreator yang disetujui mendapat RabClip Pro gratis.",
+    "aria": "Penjelasan program kreator: daftar, pilih kodemu, dan audiensmu mendapat diskon 20% untuk 3 bulan pertama"
+  },
+  "offer": {
+    "heading": "Yang didapat semua orang",
+    "earnTitle": "Kamu dapat {percent}% selama {months} bulan",
+    "earnDetail": "Dari setiap pembayaran orang yang berlangganan dengan kodemu, di {months} bulan pertama mereka. Kira-kira ${pro} per pelanggan Pro dan ${creator} per pelanggan Creator. Untuk kreator di AS, Inggris, Kanada, Swiss, dan Eropa.",
+    "youTitle": "Kamu dapat RabClip Pro, gratis",
+    "youDetail": "Pro biasanya ${price}/bulan dan mencakup {limit} jam video sebulan. Kreator yang disetujui mendapatkannya gratis selama mereka ada di program.",
+    "youDetailNoLimit": "Pro biasanya ${price}/bulan. Kreator yang disetujui mendapatkannya gratis selama mereka ada di program.",
+    "audienceTitle": "Audiensmu mendapat diskon 20%",
+    "audienceDetail": "Untuk 3 bulan pertama di paket apa pun. Berlaku lewat tautanmu atau dengan mengetik kodemu saat checkout."
+  },
+  "how": {
+    "heading": "Cara kerjanya"
+  },
+  "steps": {
+    "apply": {
+      "title": "Daftar",
+      "detail": "Ceritakan di mana kamu posting dan pilih kodemu, misalnya MAYA. Dua menit saja."
+    },
+    "review": {
+      "title": "Kami meninjau",
+      "detail": "Setiap pendaftaran ditinjau manual. Kamu mendapat email, apa pun hasilnya."
+    },
+    "share": {
+      "title": "Bagikan",
+      "detail": "Taruh linkmu di bio atau sebut kodemu di videomu. Setiap pembayaran dari penontonmu memberimu {percent}% selama {months} bulan."
+    },
+    "paid": {
+      "title": "Dibayar",
+      "detail": "Hubungkan Stripe sekali. Komisi dikirim ke rekening bankmu setiap bulan, {days} hari setelah setiap pembayaran."
+    }
+  },
+  "rules": {
+    "heading": "Aturannya",
+    "sponsored": "Tandai postingan bersponsor sebagaimana mestinya, misalnya dengan #ad.",
+    "ads": "Jangan pasang iklan atas nama RabClip atau posting kodemu di situs kupon atau diskon.",
+    "ownCode": "Jangan pakai kodemu sendiri.",
+    "incentive": "Jangan bayar atau beri hadiah agar orang daftar dengan kodemu.",
+    "end": "Kami bisa mengakhiri program atau mengeluarkan kreator kapan saja."
+  },
+  "faq": {
+    "heading": "Pertanyaan",
+    "earn": {
+      "question": "Berapa yang saya dapat?",
+      "answer": "{percent}% dari yang dibayar di web oleh setiap pelanggan yang memakai link atau kodemu, di {months} bulan pertama mereka, tanpa pajak. Satu pelanggan Pro menghasilkan sekitar ${pro} dalam waktu itu dan satu pelanggan Creator sekitar ${creator}. Paket tahunan dihitung sekali. Pembayaran yang di-refund atau di-chargeback tidak menghasilkan komisi."
+    },
+    "payout": {
+      "question": "Bagaimana saya dibayar?",
+      "answer": "Lewat Stripe, langsung ke rekening bankmu. Kamu mengaturnya sekali dari halaman kreatormu: Stripe meminta nama, alamat, tanggal lahir, dan data bank. Komisi tersedia {days} hari setelah setiap pembayaran dan dibayar setiap bulan setelah kamu punya ${minimum} atau lebih. Pembayaran tersedia di AS, Inggris, Kanada, Swiss, dan Eropa."
+    },
+    "where": {
+      "question": "Apakah saya bisa dapat komisi di tempat tinggal saya?",
+      "answer": "Komisi dibayar ke kreator yang tinggal di AS, Inggris, Kanada, Swiss, dan Eropa, karena hanya ke sana Stripe bisa membayarnya. Kreator di tempat lain tetap bisa ikut: kamu dapat RabClip Pro gratis dan kode yang memberi penontonmu diskon 20%."
+    },
+    "iphone": {
+      "question": "Apakah langganan di iPhone dihitung?",
+      "answer": "Belum. Penontonmu tetap dapat diskon di iPhone dengan kodemu, tapi komisi dihitung dari langganan yang dibeli di web."
+    },
+    "followers": {
+      "question": "Apakah ada jumlah minimum pengikut?",
+      "answer": "Tidak. Kami melihat apa yang kamu posting, bukan hanya berapa orang yang mengikuti. Kreator kecil yang sudah membuat video tentang RabClip sangat cocok."
+    },
+    "audience": {
+      "question": "Apa yang didapat audiens saya?",
+      "answer": "Siapa pun yang mendaftar lewat tautanmu atau memasukkan kodemu saat checkout mendapat diskon 20% untuk 3 bulan pertama. Di web berlaku untuk paket apa pun. Di iPhone berlaku untuk Pro: orang mengetuk “Punya kode kreator?” di aplikasi atau membuka tautan iPhone-mu."
+    },
+    "code": {
+      "question": "Bolehkah saya memilih kode sendiri?",
+      "answer": "Ya. Kode berisi 3 sampai 20 huruf, angka, atau tanda hubung, dan masing-masing hanya bisa dimiliki satu kreator. Formulir langsung memberi tahu apakah kodemu tersedia."
+    },
+    "declined": {
+      "question": "Apa yang terjadi jika pendaftaran saya ditolak?",
+      "answer": "Kamu akan mendapat email, dengan catatan dari kami kalau ada hal yang spesifik. Kamu bisa mendaftar lagi setelah 30 hari."
+    },
+    "account": {
+      "question": "Apakah saya perlu akun RabClip?",
+      "answer": "Ya. Program ini terikat ke akunmu, jadi kamu membuat akun gratis (atau masuk) sebelum mendaftar."
+    }
+  },
+  "cta": {
+    "title": "Sudah posting tentang RabClip?",
+    "body": "Daftar dengan tautan profilmu dan pilih kodemu. Kalau kamu sudah membuat video tentang RabClip, sertakan."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "title": "RabClip – Convierte videos largos en Shorts y TikToks con subtítulos",
+  "titleTemplate": "%s | RabClip",
+  "description": "Pega un enlace de YouTube, Twitch o Kick o sube un video. RabClip corta clips verticales 9:16 siguiendo a quien habla, con subtítulos palabra por palabra y sin marcas de agua. Primer clip gratis.",
+  "openGraphDescription": "Convierte videos largos de YouTube, VODs de Twitch o Kick y archivos propios en clips 9:16 con subtítulos y sin marca de agua. Primer clip gratis o autoalójalo con Docker.",
+  "twitterDescription": "Convierte videos largos en Shorts y TikToks 9:16 con subtítulos y sin marca de agua. Primer clip gratis o autoalojado con Docker.",
+  "category": "software de vídeo"
+}

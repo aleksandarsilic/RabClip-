@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "RabClip 创作者计划：{months} 个月内赚取 {percent}% 佣金",
+    "description": "制作关于 RabClip 的视频，你的观众在前 {months} 个月支付的金额中，你可获得 {percent}%，通过 Stripe 直接打到你的银行账户。你的观众前 3 个月享 8 折。"
+  },
+  "badge": "创作者计划",
+  "nav": {
+    "label": "主导航",
+    "demo": "演示",
+    "apply": "申请"
+  },
+  "hero": {
+    "title": "做关于 RabClip 的视频。{months} 个月内赚取 {percent}%。",
+    "body": "你在发布关于剪辑、播客或创作者工具的 Shorts、Reels 或 TikTok 吗？获取你自己的代码。你的观众省 20%，你获得他们前 {months} 个月付款的 {percent}%，并且在计划期间免费使用 RabClip Pro。",
+    "apply": "立即申请",
+    "noMinimum": "没有粉丝数量要求。"
+  },
+  "video": {
+    "name": "RabClip 创作者计划如何运作",
+    "description": "申请、选定代码，观众前 3 个月享 20% 折扣。获批的创作者免费获得 RabClip Pro。",
+    "aria": "创作者计划说明：申请、选定代码，观众前 3 个月享 20% 折扣"
+  },
+  "offer": {
+    "heading": "每个人能得到什么",
+    "earnTitle": "{months} 个月内赚取 {percent}%",
+    "earnDetail": "使用你的代码订阅的人，前 {months} 个月的每一笔付款都算。每位 Pro 订阅者约 ${pro}，每位 Creator 订阅者约 ${creator}。适用于美国、英国、加拿大、瑞士和欧洲的创作者。",
+    "youTitle": "你免费获得 RabClip Pro",
+    "youDetail": "Pro 通常为每月 ${price}，每月包含 {limit} 小时视频。获批的创作者在参与计划期间可免费使用。",
+    "youDetailNoLimit": "Pro 通常为每月 ${price}。获批的创作者在计划期间免费使用。",
+    "audienceTitle": "你的观众享 20% 折扣",
+    "audienceDetail": "任意方案的前 3 个月。通过你的链接，或在结账时输入你的代码即可。"
+  },
+  "how": {
+    "heading": "如何运作"
+  },
+  "steps": {
+    "apply": {
+      "title": "申请",
+      "detail": "告诉我们你在哪里发布，并选定代码，比如 MAYA。两分钟就好。"
+    },
+    "review": {
+      "title": "我们审核",
+      "detail": "每份申请都会人工审核。无论结果如何，你都会收到邮件。"
+    },
+    "share": {
+      "title": "分享",
+      "detail": "把链接放进简介，或在视频里说出你的代码。观众的每一笔付款都让你在 {months} 个月内获得 {percent}%。"
+    },
+    "paid": {
+      "title": "收款",
+      "detail": "连接一次 Stripe。佣金每月打到你的银行账户，在每笔付款 {days} 天后可用。"
+    }
+  },
+  "rules": {
+    "heading": "规则",
+    "sponsored": "赞助内容请标明，例如使用 #ad。",
+    "ads": "不要用 RabClip 的名称投放广告，也不要把代码发到优惠券或折扣网站。",
+    "ownCode": "不要使用你自己的代码。",
+    "incentive": "不要付钱或给奖励让别人用你的代码注册。",
+    "end": "我们可以随时结束计划或移除创作者。"
+  },
+  "faq": {
+    "heading": "常见问题",
+    "earn": {
+      "question": "我能赚多少？",
+      "answer": "使用你的链接或代码的每位客户在网页上支付的金额（不含税），前 {months} 个月的 {percent}%。一位 Pro 订阅者在这段时间约为你带来 ${pro}，一位 Creator 订阅者约 ${creator}。年付方案只计一次。被退款或拒付的付款不产生佣金。"
+    },
+    "payout": {
+      "question": "我怎么收款？",
+      "answer": "通过 Stripe 直接打到你的银行账户。在你的创作者页面设置一次即可：Stripe 会要求你的姓名、地址、出生日期和银行信息。佣金在每笔付款 {days} 天后可用，余额达到 ${minimum} 或以上时每月支付。目前支持美国、英国、加拿大、瑞士和欧洲。"
+    },
+    "where": {
+      "question": "我所在的地方能赚佣金吗？",
+      "answer": "佣金支付给居住在美国、英国、加拿大、瑞士和欧洲的创作者，因为 Stripe 只能向这些地方付款。其他地方的创作者也可以加入：你免费使用 RabClip Pro，并获得一个让观众享 8 折的代码。"
+    },
+    "iphone": {
+      "question": "iPhone 上的订阅算吗？",
+      "answer": "暂时不算。你的观众在 iPhone 上用你的代码仍可享受折扣，但佣金按网页上购买的订阅计算。"
+    },
+    "followers": {
+      "question": "有最低粉丝数吗？",
+      "answer": "没有。我们看你发布的内容，而不只是粉丝数量。已经在做 RabClip 视频的小型创作者非常合适。"
+    },
+    "audience": {
+      "question": "我的观众能得到什么？",
+      "answer": "通过你的链接注册，或在结账时输入你的代码，前 3 个月可享 20% 折扣。在网页上适用于任何方案。在 iPhone 上适用于 Pro：用户在应用里点“有创作者代码吗？”，或打开你的 iPhone 链接。"
+    },
+    "code": {
+      "question": "我可以自己选代码吗？",
+      "answer": "可以。代码为 3 到 20 个字母、数字或连字符，每个代码只能属于一位创作者。表单会立刻告诉你是否可用。"
+    },
+    "declined": {
+      "question": "如果申请被拒绝会怎样？",
+      "answer": "你会收到一封邮件；如果有具体原因，我们会附上说明。30 天后可以再次申请。"
+    },
+    "account": {
+      "question": "需要 RabClip 账号吗？",
+      "answer": "需要。计划与你的账号绑定，所以申请前要先创建一个免费账号（或登录）。"
+    }
+  },
+  "cta": {
+    "title": "已经在发关于 RabClip 的内容？",
+    "body": "用你的主页链接申请，并选定代码。如果已经做过关于 RabClip 的视频，请一并附上。"
+  }
+}

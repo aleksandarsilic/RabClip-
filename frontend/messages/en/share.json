@@ -1,0 +1,21 @@
+{
+  "brand": "RabClip",
+  "makeYourOwn": "Make your own",
+  "unavailableTitle": "This link isn't available",
+  "unavailable": "This share link is unavailable",
+  "createOwn": "Create your own clips",
+  "eyebrow": "Shared generation",
+  "summary": "{count, plural, one {# clip} other {# clips}} · {duration} of highlights",
+  "topVirality": "top virality score",
+  "ctaTitle": "Turn your long videos into clips like these.",
+  "ctaBody": "RabClip finds the best moments, frames the speaker and writes the captions. Free to self-host for noncommercial use and for individual creators.",
+  "try": "Try RabClip",
+  "workflowBadge": {
+    "series": "Series · {count, plural, one {# part} other {# parts}}",
+    "topic": "Topic: {topic}",
+    "recap": "Recap",
+    "trailer": "Trailer"
+  },
+  "partLabel": "Part {n}",
+  "totalDuration": "{duration} total"
+}

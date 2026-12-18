@@ -28,6 +28,20 @@ It runs with a Rust backend/worker, ffmpeg, a Next.js web UI, and an optional lo
 - Optional: `yt-dlp` for remote YouTube/Twitch/Kick links (uploads do not need it).
 - Optional: a local Whisper model/binary if you want speech transcription.
 
+## Windows desktop icon
+
+RabClip includes a Windows launcher with the RabClip logo, so you can start the app from a desktop shortcut:
+
+1. In PowerShell, run:
+
+   ```powershell
+   .\scripts\create-rabclip-shortcut.ps1
+   ```
+
+2. Double-click the new **RabClip** shortcut on your desktop. It starts the Docker stack and opens the app in your browser.
+
+You can also run `start-windows.cmd` directly from the repository root. The icon file is `assets/rabclip.ico`.
+
 ## Quick start (Docker)
 
 1. Copy the environment file:

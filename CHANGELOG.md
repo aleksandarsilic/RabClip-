@@ -4,6 +4,10 @@ What changed in RabClip for people using the product. Newest dates are first.
 
 Add a line here when a pull request changes something a user can see. Use **New**, **Improved**, **Fixed**, or **Under the hood**, describe the change in plain language, and link the pull request. Skip internal-only work, or fold it into one **Under the hood** line. Do not include customer names, email addresses, user IDs, or anything else private.
 
+## 2026-12-18
+
+- **New:** Version 1.2 adds the RabClip logo as the browser icon and a Windows desktop launcher, so you can start the local app from a desktop shortcut with the RabClip icon. ([v1.2](https://github.com/aleksandarsilic/RabClip-/releases/tag/v1.2))
+
 ## 2026-12-15
 
 - **Improved:** The landing page no longer shows a separate hosted-versus-self-hosted pricing block, and self-hosting copy now says processing runs locally without API keys or paid providers. Links that used to jump to the removed section now go to sign-up. ([#646](https://github.com/FujiwaraChoki/rabclip/pull/646))

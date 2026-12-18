@@ -1,8 +1,8 @@
-[package]
+﻿[package]
 name = "rabclip-backend"
-version = "0.1.0"
+version = "1.2.0"
 edition = "2021"
-description = "RabClip backend — turn long videos into viral short clips, locally and without API keys."
+description = "RabClip backend â€” turn long videos into viral short clips, locally and without API keys."
 license = "LicenseRef-RabClip-Noncommercial-1.1"
 readme = "README.md"
 

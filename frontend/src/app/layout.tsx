@@ -54,7 +54,11 @@ export async function generateMetadata(): Promise<Metadata> {
   publisher: COMPANY_NAME,
   category: t("category"),
   icons: {
-    icon: "/icon.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
   },
   itunes: {
     appId: APP_STORE_ID,

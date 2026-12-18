@@ -1,6 +1,6 @@
 [project]
 name = "rabclip-mcp"
-version = "0.1.0"
+version = "1.2.0"
 description = "Model Context Protocol server for RabClip — turn long videos into viral short clips."
 readme = "README.md"
 requires-python = ">=3.10"

@@ -1,6 +1,6 @@
-[package]
+﻿[package]
 name = "rabclip-core"
-version = "0.1.0"
+version = "1.2.0"
 edition = "2021"
 description = "Local, API-key-free clip selection and rendering engine for RabClip"
 license = "LicenseRef-RabClip-Noncommercial-1.1"
